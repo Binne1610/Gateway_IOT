@@ -1,0 +1,47 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\IOT_AGRI\Gateway_IOT\build\bootloader\esp-idf\esptool_py && D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/esp/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 D:/IOT_AGRI/Gateway_IOT/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/Gateway_IOT.c.obj
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c: In function 'wifi_status_handler':
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:293:29: warning: passing argument 2 of 'httpd_resp_sendstr' discards 'volatile' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  293 |     httpd_resp_sendstr(req, wifi_last_result);
+      |                             ^~~~~~~~~~~~~~~~
+In file included from D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:9:
+D:/esp/Espressif/frameworks/esp-idf-v5.5/components/esp_http_server/include/esp_http_server.h:1168:72: note: expected 'const char *' but argument is of type 'volatile char *'
+ 1168 | static inline esp_err_t httpd_resp_sendstr(httpd_req_t *r, const char *str) {
+      |                                                            ~~~~~~~~~~~~^~~
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c: In function 'wifi_connect_task':
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:311:20: warning: passing argument 1 of 'strcmp' discards 'volatile' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  311 |         if (strcmp(wifi_last_result,"WRONG_PASSWORD")!=0 &&
+      |                    ^~~~~~~~~~~~~~~~
+In file included from D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:1:
+D:/esp/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/xtensa-esp-elf/include/string.h:36:18: note: expected 'const char *' but argument is of type 'volatile char *'
+   36 | int      strcmp (const char *, const char *);
+      |                  ^~~~~~~~~~~~
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:312:20: warning: passing argument 1 of 'strcmp' discards 'volatile' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  312 |             strcmp(wifi_last_result,"FAIL")!=0)
+      |                    ^~~~~~~~~~~~~~~~
+D:/esp/Espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/xtensa-esp-elf/include/string.h:36:18: note: expected 'const char *' but argument is of type 'volatile char *'
+   36 | int      strcmp (const char *, const char *);
+      |                  ^~~~~~~~~~~~
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c: At top level:
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:67:13: warning: 'nvs_set_str_value' defined but not used [-Wunused-function]
+   67 | static void nvs_set_str_value(const char *key, const char *value)
+      |             ^~~~~~~~~~~~~~~~~
+D:/IOT_AGRI/Gateway_IOT/main/Gateway_IOT.c:48:14: warning: 'nvs_get_string' defined but not used [-Wunused-function]
+   48 | static char *nvs_get_string(const char *key)
+      |              ^~~~~~~~~~~~~~
+[5/9] Linking C static library esp-idf\main\libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable Gateway_IOT.elf
+[8/9] Generating binary image from built executable
+esptool.py v4.9.1
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated D:/IOT_AGRI/Gateway_IOT/build/Gateway_IOT.bin
+[9/9] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\IOT_AGRI\Gateway_IOT\build\esp-idf\esptool_py && D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/esp/Espressif/frameworks/esp-idf-v5.5/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/IOT_AGRI/Gateway_IOT/build/partition_table/partition-table.bin D:/IOT_AGRI/Gateway_IOT/build/Gateway_IOT.bin"
+Gateway_IOT.bin binary size 0xea1f0 bytes. Smallest app partition is 0x100000 bytes. 0x15e10 bytes (9%) free.

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>WiFi Config</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/main.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">📡</div>
+            <div class="title">ESP32 WiFi Portal</div>
+            <div class="subtitle">Cấu hình kết nối WiFi</div>
+        </div>
+
+        <div class="section">
+            <label>WiFi hiện tại:</label>
+            <div id="wifi_current">%WIFI_CURRENT%</div>
+
+            <button id="scan-btn" class="btn btn-blue" onclick="scanWifi()">QUÉT WIFI</button>
+            <div class="small-note">Nhấn để quét các mạng WiFi xung quanh và cuộn xuống danh sách.</div>
+
+            <div id="wifi-list" style="display:none;"></div>
+
+            <label>Tên WiFi (SSID)</label>
+            <input type="text" id="ssid" placeholder="Nhập tên WiFi">
+
+            <label>Mật khẩu WiFi</label>
+            <div class="input-with-toggle">
+              <input type="password" id="password" placeholder="Nhập mật khẩu WiFi">
+              <span class="pass-toggle" onclick="togglePass('password',this)" aria-label="Hiện/Ẩn">
+                <!-- eye open -->
+                <svg class="eye eye-open" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4.5c-5.1 0-9.4 3.3-11 7.5 1.6 4.2 5.9 7.5 11 7.5s9.4-3.3 11-7.5c-1.6-4.2-5.9-7.5-11-7.5Zm0 12a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/>
+                  <circle cx="12" cy="12" r="2.5"/>
+                </svg>
+                <!-- eye closed -->
+                <svg class="eye eye-closed" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3.21 2.47 21.5 20.79l-1.41 1.41-3.6-3.6C14.99 19.25 13.54 19.5 12 19.5 6.9 19.5 2.6 16.2 1 12c.67-1.62 1.75-3.08 3.09-4.3L1.8 3.88l1.41-1.41ZM12 4.5c1.2 0 2.37.19 3.45.55l-1.7 1.7A6 6 0 0 0 12 6.5a5.5 5.5 0 0 0-5.25 7.3l-1.7 1.7C3.5 14.2 2.15 13.21 1 12c1.6-4.2 5.9-7.5 11-7.5Zm5 7.5c0 .67-.11 1.31-.31 1.9l-2.09-2.09c.08-.26.12-.53.12-.81a2.75 2.75 0 0 0-2.75-2.75c-.28 0-.55.04-.81.12L8.07 6.82A5.46 5.46 0 0 1 12 6.5 5.5 5.5 0 0 1 17 12Z"/>
+                </svg>
+              </span>
+            </div>
+
+            <div id="wifi-msg" class="wifi-msg" style="display:none;"></div>
+
+            <button id="connect-btn" class="btn btn-green" onclick="connectWiFi()">KẾT NỐI THỦ CÔNG</button>
+        </div>
+
+        <div class="footer">© 2025 ESP32 Config Portal</div>
+    </div>
+</body>
+</html>
