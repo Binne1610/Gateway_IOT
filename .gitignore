@@ -1,0 +1,9 @@
+build/
+sdkconfig.old
+*.obj
+*.a
+*.map
+*.elf
+*.bin
+.vscode/
+node_modules/

@@ -12,6 +12,8 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "freertos/event_groups.h"
+#include "esp_sntp.h"
+#include <time.h>
 #include "lora_sx1278.h"
 #include "firebase_db.h"
 
@@ -337,12 +339,9 @@ static esp_err_t wifi_connect_post(httpd_req_t *req)
 
     ESP_LOGI(TAG,"Connect request SSID=%s PASS_LEN=%d", ssid, pass? (int)strlen(pass):0);
 
-    static bool sta_netif_created = false;
-    if (!sta_netif_created) {
-        // ĐÃ tạo trong start_apsta(); bỏ tạo lại để tránh trùng
-        // esp_netif_create_default_wifi_sta();
-        sta_netif_created = true; 
-    }
+    // Lưu vào NVS để tự động kết nối lần sau
+    nvs_set_str_value(KEY_SSID, ssid);
+    nvs_set_str_value(KEY_PASS, pass);
 
     wifi_config_t sta_cfg = {0};
     strncpy((char*)sta_cfg.sta.ssid, ssid, sizeof(sta_cfg.sta.ssid)-1);
@@ -350,13 +349,6 @@ static esp_err_t wifi_connect_post(httpd_req_t *req)
 
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_APSTA));
     ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &sta_cfg));
-
-    if (!wifi_event_group)
-        wifi_event_group = xEventGroupCreate();
-
-    esp_event_handler_instance_t h1,h2;
-    esp_event_handler_instance_register(WIFI_EVENT, ESP_EVENT_ANY_ID, wifi_sta_event, NULL, &h1);
-    esp_event_handler_instance_register(IP_EVENT, IP_EVENT_STA_GOT_IP, wifi_sta_event, NULL, &h2);
 
     retry_count = 0;
     sta_connected = false;
@@ -424,6 +416,11 @@ static void start_apsta(void)
     wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
     ESP_ERROR_CHECK(esp_wifi_init(&cfg));
 
+    // Khởi tạo event group và register handlers một lần duy nhất
+    wifi_event_group = xEventGroupCreate();
+    ESP_ERROR_CHECK(esp_event_handler_instance_register(WIFI_EVENT, ESP_EVENT_ANY_ID, wifi_sta_event, NULL, NULL));
+    ESP_ERROR_CHECK(esp_event_handler_instance_register(IP_EVENT, IP_EVENT_STA_GOT_IP, wifi_sta_event, NULL, NULL));
+
     wifi_config_t apcfg = {0};
     strcpy((char*)apcfg.ap.ssid, AP_SSID);
     strcpy((char*)apcfg.ap.password, AP_PASSWORD);
@@ -433,14 +430,41 @@ static void start_apsta(void)
 
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_APSTA));
     ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_AP, &apcfg));
+
+    // Thử kết nối lại Wi-Fi đã lưu nếu có
+    char *saved_ssid = nvs_get_string(KEY_SSID);
+    char *saved_pass = nvs_get_string(KEY_PASS);
+    if (saved_ssid) {
+        wifi_config_t sta_cfg = {0};
+        strncpy((char*)sta_cfg.sta.ssid, saved_ssid, sizeof(sta_cfg.sta.ssid)-1);
+        if (saved_pass) strncpy((char*)sta_cfg.sta.password, saved_pass, sizeof(sta_cfg.sta.password)-1);
+        ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &sta_cfg));
+        ESP_LOGI(TAG, "Found saved Wi-Fi: %s, connecting...", saved_ssid);
+        free(saved_ssid);
+        if (saved_pass) free(saved_pass);
+    }
+
     ESP_ERROR_CHECK(esp_wifi_start());
 
     ESP_LOGI(TAG,"APSTA started (AP SSID: %s)", AP_SSID);
 }
 
+/* ------------------ SNTP init ------------------ */
+static void sntp_init_func(void)
+{
+    ESP_LOGI(TAG, "Initializing SNTP");
+    esp_sntp_setoperatingmode(SNTP_OPMODE_POLL);
+    esp_sntp_setservername(0, "pool.ntp.org");
+    esp_sntp_init();
+    // Thiết lập múi giờ Việt Nam (UTC+7)
+    setenv("TZ", "ICT-7", 1);
+    tzset();
+}
+
 /* ------------------ LoRa RX task ------------------ */
 void lora_rx_task(void *pv) {
     uint8_t rx_buf[256];
+    char json_payload[512];
     lora_init();
     firebase_init();
     ESP_LOGI("LORA", "LoRa RX task started");
@@ -449,8 +473,49 @@ void lora_rx_task(void *pv) {
         if (len > 0) {
             rx_buf[len] = 0;
             ESP_LOGI("LORA", "Received: %s", rx_buf);
-            // Đẩy dữ liệu lên Firebase
-            firebase_send_json("gateway/data", (char*)rx_buf);
+            
+            // Lấy thời gian hiện tại
+            time_t now;
+            struct tm timeinfo;
+            time(&now);
+            localtime_r(&now, &timeinfo);
+            char strftime_buf[64];
+            strftime(strftime_buf, sizeof(strftime_buf), "%Y-%m-%d %H:%M:%S", &timeinfo);
+
+            // Chuyển đổi chuỗi "pH:9.00;RH:0.00;..." sang JSON {"time":"...","pH":"9.00",...}
+            memset(json_payload, 0, sizeof(json_payload));
+            strcat(json_payload, "{");
+            
+            // Thêm thời gian vào JSON
+            strcat(json_payload, "\"time\":\"");
+            strcat(json_payload, strftime_buf);
+            strcat(json_payload, "\"");
+
+            char *temp_buf = strdup((char*)rx_buf);
+            char *token = strtok(temp_buf, ";");
+            while (token != NULL) {
+                char *colon = strchr(token, ':');
+                if (colon) {
+                    *colon = 0;
+                    char *key = token;
+                    char *value = colon + 1;
+                    strcat(json_payload, ",\"");
+                    strcat(json_payload, key);
+                    strcat(json_payload, "\":\"");
+                    strcat(json_payload, value);
+                    strcat(json_payload, "\"");
+                }
+                token = strtok(NULL, ";");
+            }
+            strcat(json_payload, "}");
+            free(temp_buf);
+
+            // Chỉ đẩy dữ liệu lên Firebase nếu đã có Wi-Fi
+            if (sta_connected) {
+                firebase_send_json("gateway/data", json_payload);
+            } else {
+                ESP_LOGW("LORA", "Wi-Fi not connected, skipping Firebase upload");
+            }
         }
         vTaskDelay(pdMS_TO_TICKS(100));
     }
@@ -473,6 +538,7 @@ void app_main(void)
     esp_log_level_set("httpd_parser", ESP_LOG_INFO);
 
     start_apsta();
+    sntp_init_func();
 
     httpd_handle_t server = start_webserver();
     if (!server) {
