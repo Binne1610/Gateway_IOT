@@ -1,0 +1,30 @@
+# ESP-IDF build files
+build/
+sdkconfig
+sdkconfig.old
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/c_cpp_properties.json
+
+# Dependencies
+dependencies/
+managed_components/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
