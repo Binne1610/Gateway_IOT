@@ -21,7 +21,7 @@ if("${CONFIG}" STREQUAL "" OR "${CONFIG}" STREQUAL "")
   "ldgen_libraries"
   "ldgen_libraries.in"
   "main.js.S"
-  "project_elf_src_esp32.c"
+  "project_elf_src_esp32s3.c"
   "style.css.S"
   "x509_crt_bundle.S"
   )

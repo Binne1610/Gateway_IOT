@@ -139,7 +139,7 @@ esp_err_t lora_init(void) {
     lora_write_reg(REG_FRF_MID, (uint8_t)(frf >> 8));
     lora_write_reg(REG_FRF_LSB, (uint8_t)(frf >> 0));
     lora_write_reg(REG_MODEM_CONFIG_1, 0x72);
-    lora_write_reg(REG_MODEM_CONFIG_2, 0x74);
+    lora_write_reg(REG_MODEM_CONFIG_2, 0x94); // SF9 (0x94) thay vì SF7 (0x74) - ĐỒNG BỘ VỚI NODE
     lora_write_reg(REG_MODEM_CONFIG_3, 0x04);
     lora_write_reg(REG_PREAMBLE_MSB, 0x00);
     lora_write_reg(REG_PREAMBLE_LSB, 0x08);
@@ -148,7 +148,7 @@ esp_err_t lora_init(void) {
     lora_write_reg(REG_LNA, 0x23);
     lora_standby();
     ESP_LOGI(TAG, "LoRa initialized successfully");
-    ESP_LOGI(TAG, "Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34");
+    ESP_LOGI(TAG, "Frequency: 433.175 MHz, BW: 125 kHz, SF: 9, CR: 4/5, Sync: 0x34");
     return ESP_OK;
 }
 

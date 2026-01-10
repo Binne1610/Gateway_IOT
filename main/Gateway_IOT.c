@@ -1,12 +1,15 @@
 #include <string.h>
 #include <stdlib.h>
 #include <ctype.h>
+#include <time.h>
+#include <sys/time.h>
 #include "esp_log.h"
 #include "esp_event.h"
 #include "esp_wifi.h"
 #include "esp_netif.h"
 #include "esp_system.h"
 #include "esp_http_server.h"
+#include "esp_sntp.h"
 #include "nvs_flash.h"
 #include "nvs.h"
 #include "freertos/FreeRTOS.h"
@@ -28,6 +31,15 @@ extern const char favicon_ico_end[]   asm("_binary_favicon_ico_end");
 #define AP_PASSWORD "Bkiot@2024"
 
 static const char *TAG = "AP_WEB";
+
+/* FIFO Queue cho dữ liệu sensor */
+#define QUEUE_SIZE 50
+typedef struct {
+    char data[256];
+    int len;
+} sensor_data_t;
+
+static QueueHandle_t sensor_queue = NULL;
 
 #define NVS_NS   "config"
 #define KEY_SSID "wifi_ssid"
@@ -279,10 +291,26 @@ static void wifi_sta_event(void *arg, esp_event_base_t base, int32_t id, void *d
         ESP_LOGI(TAG,"Got IP: " IPSTR, IP2STR(&event->ip_info.ip));
         sta_connected = true;
         wifi_config_t cfg;
-        if (esp_wifi_get_config(WIFI_IF_STA, &cfg) == ESP_OK)
+        if (esp_wifi_get_config(WIFI_IF_STA, &cfg) == ESP_OK) {
             strncpy(connected_ssid,(char*)cfg.sta.ssid,sizeof(connected_ssid)-1);
+            // Lưu WiFi vào NVS để tự động kết nối lần sau
+            nvs_set_str_value(KEY_SSID, (char*)cfg.sta.ssid);
+            nvs_set_str_value(KEY_PASS, (char*)cfg.sta.password);
+            ESP_LOGI(TAG, "Saved WiFi credentials to NVS");
+        }
+        ESP_LOGI(TAG, "WiFi connected successfully to SSID: %s", connected_ssid);
         xEventGroupSetBits(wifi_event_group, WIFI_CONNECTED_BIT);
         strcpy((char*)wifi_last_result,"CONNECTED");
+        
+        // Khởi tạo SNTP để đồng bộ thời gian từ Internet
+        ESP_LOGI(TAG, "Initializing SNTP for time sync...");
+        esp_sntp_setoperatingmode(SNTP_OPMODE_POLL);
+        esp_sntp_setservername(0, "pool.ntp.org");
+        esp_sntp_init();
+        
+        // Đặt timezone cho Việt Nam (UTC+7)
+        setenv("TZ", "UTC-7", 1);
+        tzset();
     }
 }
 
@@ -290,7 +318,7 @@ static void wifi_sta_event(void *arg, esp_event_base_t base, int32_t id, void *d
 static esp_err_t wifi_status_handler(httpd_req_t *req)
 {
     httpd_resp_set_type(req,"text/plain");
-    httpd_resp_sendstr(req, wifi_last_result);
+    httpd_resp_sendstr(req, (const char*)wifi_last_result);
     return ESP_OK;
 }
 
@@ -308,8 +336,8 @@ static void wifi_connect_task(void *param)
         strcpy((char*)wifi_last_result,"CONNECTED");
     } else if (bits & WIFI_FAIL_BIT) {
         // Giữ nguyên FAIL hay WRONG_PASSWORD đã set ở handler
-        if (strcmp(wifi_last_result,"WRONG_PASSWORD")!=0 &&
-            strcmp(wifi_last_result,"FAIL")!=0)
+        if (strcmp((const char*)wifi_last_result,"WRONG_PASSWORD")!=0 &&
+            strcmp((const char*)wifi_last_result,"FAIL")!=0)
             strcpy((char*)wifi_last_result,"FAIL");
     } else {
         strcpy((char*)wifi_last_result,"TIMEOUT");
@@ -415,6 +443,40 @@ static httpd_handle_t start_webserver(void)
     return srv;
 }
 
+/* ------------------ Auto connect saved WiFi ------------------ */
+static void auto_connect_saved_wifi(void)
+{
+    char *saved_ssid = nvs_get_string(KEY_SSID);
+    char *saved_pass = nvs_get_string(KEY_PASS);
+    
+    if (saved_ssid && strlen(saved_ssid) > 0) {
+        ESP_LOGI(TAG, "Found saved WiFi: %s, attempting auto-connect...", saved_ssid);
+        
+        wifi_config_t sta_cfg = {0};
+        strncpy((char*)sta_cfg.sta.ssid, saved_ssid, sizeof(sta_cfg.sta.ssid)-1);
+        if (saved_pass) {
+            strncpy((char*)sta_cfg.sta.password, saved_pass, sizeof(sta_cfg.sta.password)-1);
+        }
+        
+        esp_wifi_set_mode(WIFI_MODE_APSTA);
+        esp_wifi_set_config(WIFI_IF_STA, &sta_cfg);
+        
+        if (!wifi_event_group)
+            wifi_event_group = xEventGroupCreate();
+        
+        esp_event_handler_instance_t h1, h2;
+        esp_event_handler_instance_register(WIFI_EVENT, ESP_EVENT_ANY_ID, wifi_sta_event, NULL, &h1);
+        esp_event_handler_instance_register(IP_EVENT, IP_EVENT_STA_GOT_IP, wifi_sta_event, NULL, &h2);
+        
+        esp_wifi_connect();
+    } else {
+        ESP_LOGI(TAG, "No saved WiFi credentials found");
+    }
+    
+    if (saved_ssid) free(saved_ssid);
+    if (saved_pass) free(saved_pass);
+}
+
 /* ------------------ Start AP+STA ------------------ */
 static void start_apsta(void)
 {
@@ -436,23 +498,108 @@ static void start_apsta(void)
     ESP_ERROR_CHECK(esp_wifi_start());
 
     ESP_LOGI(TAG,"APSTA started (AP SSID: %s)", AP_SSID);
+    
+    // Tự động kết nối WiFi đã lưu (nếu có)
+    auto_connect_saved_wifi();
+}
+
+/* ------------------ Convert sensor data to JSON ------------------ */
+static void convert_to_json(const char *raw_data, char *json_out, size_t json_size) {
+    // Input: "pH:4.90;RH_THEC:27.90;Temp_THEC:26.90;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:54.8;Temp_SW:29.4;"
+    // Output: {"pH":4.90,"RH_THEC":27.90,"Temp_THEC":26.90,...,"timestamp":"2026-01-09 14:30:25"}
+    
+    char *out = json_out;
+    out += snprintf(out, json_size - (out - json_out), "{");
+    
+    char *data_copy = strdup(raw_data);
+    if (!data_copy) {
+        snprintf(json_out, json_size, "{}");
+        return;
+    }
+    
+    char *token = strtok(data_copy, ";");
+    bool first = true;
+    
+    while (token != NULL) {
+        char *colon = strchr(token, ':');
+        if (colon) {
+            *colon = '\0';
+            char *key = token;
+            char *value = colon + 1;
+            
+            if (!first) {
+                out += snprintf(out, json_size - (out - json_out), ",");
+            }
+            out += snprintf(out, json_size - (out - json_out), "\"%s\":%s", key, value);
+            first = false;
+        }
+        token = strtok(NULL, ";");
+    }
+    
+    // Thêm timestamp
+    time_t now;
+    struct tm timeinfo;
+    time(&now);
+    localtime_r(&now, &timeinfo);
+    
+    char timestamp[32];
+    strftime(timestamp, sizeof(timestamp), "%Y-%m-%d %H:%M:%S", &timeinfo);
+    
+    if (!first) {
+        out += snprintf(out, json_size - (out - json_out), ",");
+    }
+    out += snprintf(out, json_size - (out - json_out), "\"timestamp\":\"%s\"", timestamp);
+    
+    snprintf(out, json_size - (out - json_out), "}");
+    free(data_copy);
 }
 
 /* ------------------ LoRa RX task ------------------ */
 void lora_rx_task(void *pv) {
     uint8_t rx_buf[256];
     lora_init();
-    firebase_init();
     ESP_LOGI("LORA", "LoRa RX task started");
     while (1) {
         int len = lora_receive(rx_buf, sizeof(rx_buf));
         if (len > 0) {
             rx_buf[len] = 0;
             ESP_LOGI("LORA", "Received: %s", rx_buf);
-            // Đẩy dữ liệu lên Firebase
-            firebase_send_json("gateway/data", (char*)rx_buf);
+            
+            // Push vào queue thay vì gửi trực tiếp
+            sensor_data_t sensor_data;
+            memcpy(sensor_data.data, rx_buf, len);
+            sensor_data.data[len] = 0;
+            sensor_data.len = len;
+            
+            if (xQueueSend(sensor_queue, &sensor_data, 0) != pdTRUE) {
+                ESP_LOGW("LORA", "Queue full, data dropped!");
+            } else {
+                ESP_LOGI("LORA", "Data pushed to queue");
+            }
         }
         vTaskDelay(pdMS_TO_TICKS(100));
+    }
+}
+
+/* ------------------ Firebase upload task ------------------ */
+void firebase_upload_task(void *pv) {
+    firebase_init();
+    ESP_LOGI("FIREBASE", "Firebase upload task started");
+    
+    sensor_data_t sensor_data;
+    while (1) {
+        // Chờ dữ liệu từ queue (block cho đến khi có data)
+        if (xQueueReceive(sensor_queue, &sensor_data, portMAX_DELAY) == pdTRUE) {
+            ESP_LOGI("FIREBASE", "Processing data from queue: %s", sensor_data.data);
+            
+            // Chuyển đổi sang JSON
+            char json_data[512];
+            convert_to_json(sensor_data.data, json_data, sizeof(json_data));
+            ESP_LOGI("FIREBASE", "JSON: %s", json_data);
+            
+            // Gửi lên Firebase (có thể mất 1-2s, nhưng không block LoRa RX)
+            firebase_send_json("gateway/data", json_data);
+        }
     }
 }
 
@@ -481,7 +628,19 @@ void app_main(void)
         esp_restart();
     }
 
-    xTaskCreate(lora_rx_task, "lora_rx_task", 4096, NULL, 10, NULL);
+    // Tạo FIFO queue
+    sensor_queue = xQueueCreate(QUEUE_SIZE, sizeof(sensor_data_t));
+    if (sensor_queue == NULL) {
+        ESP_LOGE(TAG, "Failed to create queue!");
+        esp_restart();
+    }
+    ESP_LOGI(TAG, "FIFO Queue created (size: %d)", QUEUE_SIZE);
+    
+    // Tạo LoRa RX task (priority 10 - cao)
+    xTaskCreate(lora_rx_task, "lora_rx_task", 8192, NULL, 10, NULL);
+    
+    // Tạo Firebase upload task (priority 5 - thấp hơn)
+    xTaskCreate(firebase_upload_task, "firebase_task", 8192, NULL, 5, NULL);
 
     ESP_LOGI(TAG,"=================================");
     ESP_LOGI(TAG,"Portal Ready");

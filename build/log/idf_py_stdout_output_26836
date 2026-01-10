@@ -1,0 +1,762 @@
+Command: D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\esp\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM5 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 D:\IOT_AGRI\Gateway_IOT\build\Gateway_IOT.elf D:\IOT_AGRI\Gateway_IOT\build\bootloader\bootloader.elf --force-color -m 'D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\esp\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-p' 'COM5'
+[0;32mI (126) esp_image: segment 1: paddr=00047770 vaddr=3fc9c500 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x420084e7
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37748h (227144) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=00047770 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0004c2f4 vaddr=40374000 size=03d24h ( 15652) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac7b8h (706488) map[0m
+[0;32mI (262) esp_image: segment 4: paddr=000fc7e0 vaddr=40377d24 size=14728h ( 83752) load[0m
+[0;32mI (280) esp_image: segment 5: paddr=00110f10 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (290) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (291) boot: Disabling RNG early entropy source...[0m
+[0;32mI (301) cpu_start: Multicore app[0m
+[0;32mI (310) cpu_start: Pro cpu start user code[0m
+[0;32mI (310) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (310) app_init: Application information:[0m
+[0;32mI (310) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (314) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (318) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (324) app_init: ELF file SHA256:  2589bfc48...[0m
+[0;32mI (328) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (331) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (355) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (360) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: gd[0m
+[0;32mI (374) spi_flash: flash io: dio[0m
+[0;33mW (376) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (389) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (395) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (402) main_task: Started on CPU0[0m
+[0;32mI (412) main_task: Calling app_main()[0m
+[0;32mI (412) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (442) pp: pp rom version: e7ae62f[0m
+[0;32mI (442) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (452) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (462) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (462) wifi:wifi certification version: v7.0[0m
+[0;32mI (462) wifi:config NVS flash: enabled[0m
+[0;32mI (462) wifi:config nano formatting: disabled[0m
+[0;32mI (472) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (472) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (472) wifi:Init management short buffer num: 32[0m
+[0;32mI (482) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (482) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (492) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (492) wifi:Init static rx buffer num: 10[0m
+[0;32mI (492) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (502) wifi_init: rx ba win: 6[0m
+[0;32mI (502) wifi_init: accept mbox: 6[0m
+[0;32mI (502) wifi_init: tcpip mbox: 32[0m
+[0;32mI (512) wifi_init: udp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp tx win: 5760[0m
+[0;32mI (522) wifi_init: tcp rx win: 5760[0m
+[0;32mI (522) wifi_init: tcp mss: 1440[0m
+[0;32mI (522) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (532) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (542) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (572) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (572) wifi:enable tsf[0m
+[0;32mI (582) wifi:Total power save buffer number: 16[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (592) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (602) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (602) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (622) AP_WEB: HTTP server started[0m
+[0;32mI (622) AP_WEB: FIFO Queue created (size: 50)[0m
+[0;32mI (622) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (622) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (632) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (642) FIREBASE: Firebase upload task started[0m
+[0;32mI (642) AP_WEB: =================================[0m
+[0;32mI (642) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (652) AP_WEB: Portal Ready[0m
+[0;32mI (652) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (652) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (662) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (662) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (662) AP_WEB: =================================[0m
+[0;32mI (672) LoRa_RX: LoRa initialized successfully[0m
+[0;32mI (672) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34[0m
+[0;32mI (682) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (682) LORA: LoRa RX task started[0m
+[0;32mI (692) wifi:security: WPA2-PSK, phy: bgn, rssi: -36[0m
+[0;32mI (702) wifi:pm start, type: 1[0m
+
+[0;32mI (702) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (712) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (722) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (692) main_task: Returned from app_main()[0m
+[0;32mI (752) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3952) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3952) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (3952) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (3952) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (3962) AP_WEB: Initializing SNTP for time sync...[0m
+[0;32mI (4572) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (4572) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:59.0;Temp_SW:29.4;[0m
+[0;32mI (4582) LORA: Data pushed to queue[0m
+[0;32mI (4582) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:59.0;Temp_SW:29.4;[0m
+[0;32mI (4592) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":59.0,"Temp_SW":29.4,"timestamp":"2026-01-09 19:11:10"}[0m
+[0;32mI (4832) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (5272) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (5272) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":59.0,"Temp_SW":29.4,"timestamp":"2026-01-09 19:11:10"}[0m
+[0;33mW (9682) LoRa_RX: RX Timeout[0m
+[0;33mW (14782) LoRa_RX: RX Timeout[0m
+[0;33mW (19882) LoRa_RX: RX Timeout[0m
+[0;33mW (24982) LoRa_RX: RX Timeout[0m
+[0;33mW (30082) LoRa_RX: RX Timeout[0m
+[0;33mW (35182) LoRa_RX: RX Timeout[0m
+[0;33mW (40282) LoRa_RX: RX Timeout[0m
+[0;33mW (45382) LoRa_RX: RX Timeout[0m
+[0;33mW (50482) LoRa_RX: RX Timeout[0m
+[0;33mW (55582) LoRa_RX: RX Timeout[0m
+[0;33mW (60682) LoRa_RX: RX Timeout[0m
+[0;33mW (65782) LoRa_RX: RX Timeout[0m
+[0;32mI (65892) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 12 dB[0m
+[0;32mI (65892) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:59.0;Temp_SW:29.4;[0m
+[0;32mI (65902) LORA: Data pushed to queue[0m
+[0;32mI (65902) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:59.0;Temp_SW:29.4;[0m
+[0;32mI (65912) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":59.0,"Temp_SW":29.4,"timestamp":"2026-01-09 19:12:42"}[0m
+[0;32mI (66162) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (66622) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (66632) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":59.0,"Temp_SW":29.4,"timestamp":"2026-01-09 19:12:42"}[0m
+[0;33mW (71002) LoRa_RX: RX Timeout[0m
+[0;33mW (76102) LoRa_RX: RX Timeout[0m
+[0;33mW (81202) LoRa_RX: RX Timeout[0m
+[0;33mW (86302) LoRa_RX: RX Timeout[0m
+[0;33mW (91402) LoRa_RX: RX Timeout[0m
+[0;33mW (96502) LoRa_RX: RX Timeout[0m
+[0;33mW (101602) LoRa_RX: RX Timeout[0m
+[0;33mW (106702) LoRa_RX: RX Timeout[0m
+[0;33mW (111802) LoRa_RX: RX Timeout[0m
+[0;33mW (116902) LoRa_RX: RX Timeout[0m
+[0;33mW (122002) LoRa_RX: RX Timeout[0m
+[0;33mW (127102) LoRa_RX: RX Timeout[0m
+[0;32mI (127212) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (127212) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.90;K:1.10;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (127222) LORA: Data pushed to queue[0m
+[0;32mI (127222) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.90;K:1.10;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (127232) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.90,"K":1.10,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:13:43"}[0m
+[0;32mI (127472) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (127942) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (127942) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.90,"K":1.10,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:13:43"}[0m
+[0;33mW (132322) LoRa_RX: RX Timeout[0m
+[0;33mW (137422) LoRa_RX: RX Timeout[0m
+[0;33mW (142522) LoRa_RX: RX Timeout[0m
+[0;33mW (147622) LoRa_RX: RX Timeout[0m
+[0;33mW (152722) LoRa_RX: RX Timeout[0m
+[0;33mW (157822) LoRa_RX: RX Timeout[0m
+[0;33mW (162922) LoRa_RX: RX Timeout[0m
+[0;33mW (168022) LoRa_RX: RX Timeout[0m
+[0;33mW (173122) LoRa_RX: RX Timeout[0m
+[0;33mW (178222) LoRa_RX: RX Timeout[0m
+[0;33mW (183322) LoRa_RX: RX Timeout[0m
+[0;33mW (188422) LoRa_RX: RX Timeout[0m
+[0;32mI (188532) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (188532) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (188542) LORA: Data pushed to queue[0m
+[0;32mI (188542) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (188552) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:14:44"}[0m
+[0;32mI (188772) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (189212) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (189212) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:14:44"}[0m
+[0;33mW (193642) LoRa_RX: RX Timeout[0m
+[0;33mW (198742) LoRa_RX: RX Timeout[0m
+[0;33mW (203842) LoRa_RX: RX Timeout[0m
+[0;33mW (208942) LoRa_RX: RX Timeout[0m
+[0;33mW (214042) LoRa_RX: RX Timeout[0m
+[0;33mW (219142) LoRa_RX: RX Timeout[0m
+[0;33mW (224242) LoRa_RX: RX Timeout[0m
+[0;33mW (229342) LoRa_RX: RX Timeout[0m
+[0;33mW (234442) LoRa_RX: RX Timeout[0m
+[0;33mW (239542) LoRa_RX: RX Timeout[0m
+[0;33mW (244642) LoRa_RX: RX Timeout[0m
+[0;33mW (249742) LoRa_RX: RX Timeout[0m
+[0;32mI (249852) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 9 dB[0m
+[0;32mI (249852) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (249862) LORA: Data pushed to queue[0m
+[0;32mI (249862) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (249872) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:15:46"}[0m
+[0;32mI (250162) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (250642) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (250642) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:15:46"}[0m
+[0;33mW (254962) LoRa_RX: RX Timeout[0m
+[0;33mW (260062) LoRa_RX: RX Timeout[0m
+[0;33mW (265162) LoRa_RX: RX Timeout[0m
+[0;33mW (270262) LoRa_RX: RX Timeout[0m
+[0;33mW (275362) LoRa_RX: RX Timeout[0m
+[0;33mW (280462) LoRa_RX: RX Timeout[0m
+[0;33mW (285562) LoRa_RX: RX Timeout[0m
+[0;33mW (290662) LoRa_RX: RX Timeout[0m
+[0;33mW (295762) LoRa_RX: RX Timeout[0m
+[0;33mW (300862) LoRa_RX: RX Timeout[0m
+[0;33mW (305962) LoRa_RX: RX Timeout[0m
+[0;33mW (311062) LoRa_RX: RX Timeout[0m
+[0;32mI (311172) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (311172) LORA: Received: pH:5.40;RH_THEC:27.50;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (311182) LORA: Data pushed to queue[0m
+[0;32mI (311182) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.50;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (311192) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.50,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:16:47"}[0m
+[0;32mI (311442) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (311922) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (311922) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.50,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:16:47"}[0m
+[0;33mW (316282) LoRa_RX: RX Timeout[0m
+[0;33mW (321382) LoRa_RX: RX Timeout[0m
+[0;33mW (326482) LoRa_RX: RX Timeout[0m
+[0;33mW (331582) LoRa_RX: RX Timeout[0m
+[0;33mW (336682) LoRa_RX: RX Timeout[0m
+[0;33mW (341782) LoRa_RX: RX Timeout[0m
+[0;33mW (346882) LoRa_RX: RX Timeout[0m
+[0;33mW (351982) LoRa_RX: RX Timeout[0m
+[0;33mW (357082) LoRa_RX: RX Timeout[0m
+[0;33mW (362182) LoRa_RX: RX Timeout[0m
+[0;33mW (367282) LoRa_RX: RX Timeout[0m
+[0;33mW (372382) LoRa_RX: RX Timeout[0m
+[0;32mI (372492) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 9 dB[0m
+[0;32mI (372492) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.4;[0m
+[0;32mI (372502) LORA: Data pushed to queue[0m
+[0;32mI (372502) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.4;[0m
+[0;32mI (372512) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.4,"timestamp":"2026-01-09 19:17:48"}[0m
+[0;32mI (372752) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (373332) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (373332) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.4,"timestamp":"2026-01-09 19:17:48"}[0m
+[0;33mW (377602) LoRa_RX: RX Timeout[0m
+[0;33mW (382702) LoRa_RX: RX Timeout[0m
+[0;33mW (387802) LoRa_RX: RX Timeout[0m
+[0;33mW (392902) LoRa_RX: RX Timeout[0m
+[0;33mW (398002) LoRa_RX: RX Timeout[0m
+[0;33mW (403102) LoRa_RX: RX Timeout[0m
+[0;33mW (408202) LoRa_RX: RX Timeout[0m
+[0;33mW (413302) LoRa_RX: RX Timeout[0m
+[0;33mW (418402) LoRa_RX: RX Timeout[0m
+[0;33mW (423502) LoRa_RX: RX Timeout[0m
+[0;33mW (428602) LoRa_RX: RX Timeout[0m
+[0;33mW (433702) LoRa_RX: RX Timeout[0m
+[0;32mI (433822) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 10 dB[0m
+[0;32mI (433822) LORA: Received: pH:5.40;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (433832) LORA: Data pushed to queue[0m
+[0;32mI (433832) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (433842) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:18:50"}[0m
+[0;32mI (434072) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (434502) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (434502) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:18:50"}[0m
+[0;33mW (438932) LoRa_RX: RX Timeout[0m
+[0;33mW (444032) LoRa_RX: RX Timeout[0m
+[0;33mW (449132) LoRa_RX: RX Timeout[0m
+[0;33mW (454232) LoRa_RX: RX Timeout[0m
+[0;33mW (459332) LoRa_RX: RX Timeout[0m
+[0;33mW (464432) LoRa_RX: RX Timeout[0m
+[0;33mW (469532) LoRa_RX: RX Timeout[0m
+[0;33mW (474632) LoRa_RX: RX Timeout[0m
+[0;33mW (479732) LoRa_RX: RX Timeout[0m
+[0;33mW (484832) LoRa_RX: RX Timeout[0m
+[0;33mW (489932) LoRa_RX: RX Timeout[0m
+[0;33mW (495032) LoRa_RX: RX Timeout[0m
+[0;32mI (495142) LoRa_RX: Packet received: 96 bytes, RSSI: -89 dBm, SNR: 10 dB[0m
+[0;32mI (495142) LORA: Received: pH:5.40;RH_THEC:27.50;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (495152) LORA: Data pushed to queue[0m
+[0;32mI (495152) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.50;Temp_THEC:27.40;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (495162) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.50,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:19:51"}[0m
+[0;32mI (495412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (495892) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (495892) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.50,"Temp_THEC":27.40,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:19:51"}[0m
+[0;33mW (500252) LoRa_RX: RX Timeout[0m
+[0;33mW (505352) LoRa_RX: RX Timeout[0m
+[0;33mW (510452) LoRa_RX: RX Timeout[0m
+[0;33mW (515552) LoRa_RX: RX Timeout[0m
+[0;33mW (520652) LoRa_RX: RX Timeout[0m
+[0;33mW (525752) LoRa_RX: RX Timeout[0m
+[0;33mW (530852) LoRa_RX: RX Timeout[0m
+[0;33mW (535952) LoRa_RX: RX Timeout[0m
+[0;33mW (541052) LoRa_RX: RX Timeout[0m
+[0;33mW (546152) LoRa_RX: RX Timeout[0m
+[0;33mW (551252) LoRa_RX: RX Timeout[0m
+[0;33mW (556352) LoRa_RX: RX Timeout[0m
+[0;32mI (556462) LoRa_RX: Packet received: 96 bytes, RSSI: -86 dBm, SNR: 10 dB[0m
+[0;32mI (556462) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (556472) LORA: Data pushed to queue[0m
+[0;32mI (556472) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (556482) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:20:52"}[0m
+[0;32mI (556772) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (557242) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (557242) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:20:52"}[0m
+[0;33mW (561572) LoRa_RX: RX Timeout[0m
+[0;33mW (566672) LoRa_RX: RX Timeout[0m
+[0;33mW (571772) LoRa_RX: RX Timeout[0m
+[0;33mW (576872) LoRa_RX: RX Timeout[0m
+[0;33mW (581972) LoRa_RX: RX Timeout[0m
+[0;33mW (587072) LoRa_RX: RX Timeout[0m
+[0;33mW (592172) LoRa_RX: RX Timeout[0m
+[0;33mW (597272) LoRa_RX: RX Timeout[0m
+[0;33mW (602372) LoRa_RX: RX Timeout[0m
+[0;33mW (607472) LoRa_RX: RX Timeout[0m
+[0;33mW (612572) LoRa_RX: RX Timeout[0m
+[0;33mW (617672) LoRa_RX: RX Timeout[0m
+[0;33mW (622772) LoRa_RX: RX Timeout[0m
+[0;33mW (627872) LoRa_RX: RX Timeout[0m
+[0;32mI (627992) LoRa_RX: Packet received: 96 bytes, RSSI: -86 dBm, SNR: 10 dB[0m
+[0;32mI (627992) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (628002) LORA: Data pushed to queue[0m
+[0;32mI (628002) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (628012) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:22:04"}[0m
+[0;32mI (628242) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (628672) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (628672) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:22:04"}[0m
+[0;33mW (633102) LoRa_RX: RX Timeout[0m
+[0;33mW (638202) LoRa_RX: RX Timeout[0m
+[0;33mW (643302) LoRa_RX: RX Timeout[0m
+[0;33mW (648402) LoRa_RX: RX Timeout[0m
+[0;33mW (653502) LoRa_RX: RX Timeout[0m
+[0;33mW (658602) LoRa_RX: RX Timeout[0m
+[0;33mW (663702) LoRa_RX: RX Timeout[0m
+[0;33mW (668802) LoRa_RX: RX Timeout[0m
+[0;33mW (673902) LoRa_RX: RX Timeout[0m
+[0;33mW (679002) LoRa_RX: RX Timeout[0m
+[0;33mW (684102) LoRa_RX: RX Timeout[0m
+[0;33mW (689202) LoRa_RX: RX Timeout[0m
+[0;32mI (689312) LoRa_RX: Packet received: 96 bytes, RSSI: -87 dBm, SNR: 9 dB[0m
+[0;32mI (689312) LORA: Received: pH:5.40;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.4;[0m
+[0;32mI (689322) LORA: Data pushed to queue[0m
+[0;32mI (689322) FIREBASE: Processing data from queue: pH:5.40;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.4;[0m
+[0;32mI (689332) FIREBASE: JSON: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.4,"timestamp":"2026-01-09 19:23:05"}[0m
+[0;32mI (689572) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (690002) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (690002) FIREBASE: Payload: {"pH":5.40,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.4,"timestamp":"2026-01-09 19:23:05"}[0m
+[0;33mW (694422) LoRa_RX: RX Timeout[0m
+[0;33mW (699522) LoRa_RX: RX Timeout[0m
+[0;33mW (704622) LoRa_RX: RX Timeout[0m
+[0;33mW (709722) LoRa_RX: RX Timeout[0m
+[0;33mW (714822) LoRa_RX: RX Timeout[0m
+[0;33mW (719922) LoRa_RX: RX Timeout[0m
+[0;33mW (725022) LoRa_RX: RX Timeout[0m
+[0;33mW (730122) LoRa_RX: RX Timeout[0m
+[0;33mW (735222) LoRa_RX: RX Timeout[0m
+[0;33mW (740322) LoRa_RX: RX Timeout[0m
+[0;33mW (745422) LoRa_RX: RX Timeout[0m
+[0;33mW (750522) LoRa_RX: RX Timeout[0m
+[0;32mI (750632) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (750632) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (750642) LORA: Data pushed to queue[0m
+[0;32mI (750642) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.8;Temp_SW:29.4;[0m
+[0;32mI (750652) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:24:06"}[0m
+[0;32mI (750882) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (751312) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (751312) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.8,"Temp_SW":29.4,"timestamp":"2026-01-09 19:24:06"}[0m
+[0;33mW (755742) LoRa_RX: RX Timeout[0m
+[0;33mW (760842) LoRa_RX: RX Timeout[0m
+[0;33mW (765942) LoRa_RX: RX Timeout[0m
+[0;33mW (771042) LoRa_RX: RX Timeout[0m
+[0;33mW (776142) LoRa_RX: RX Timeout[0m
+[0;33mW (781242) LoRa_RX: RX Timeout[0m
+[0;33mW (786342) LoRa_RX: RX Timeout[0m
+[0;33mW (791442) LoRa_RX: RX Timeout[0m
+[0;33mW (796542) LoRa_RX: RX Timeout[0m
+[0;33mW (801642) LoRa_RX: RX Timeout[0m
+[0;33mW (806742) LoRa_RX: RX Timeout[0m
+[0;33mW (811842) LoRa_RX: RX Timeout[0m
+[0;32mI (811952) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (811952) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (811962) LORA: Data pushed to queue[0m
+[0;32mI (811962) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.6;Temp_SW:29.4;[0m
+[0;32mI (811972) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:25:08"}[0m
+[0;32mI (812222) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (812692) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (812692) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.6,"Temp_SW":29.4,"timestamp":"2026-01-09 19:25:08"}[0m
+[0;33mW (817062) LoRa_RX: RX Timeout[0m
+[0;33mW (822162) LoRa_RX: RX Timeout[0m
+[0;33mW (827262) LoRa_RX: RX Timeout[0m
+[0;33mW (832362) LoRa_RX: RX Timeout[0m
+[0;33mW (837462) LoRa_RX: RX Timeout[0m
+[0;33mW (842562) LoRa_RX: RX Timeout[0m
+[0;33mW (847662) LoRa_RX: RX Timeout[0m
+[0;33mW (852762) LoRa_RX: RX Timeout[0m
+[0;33mW (857862) LoRa_RX: RX Timeout[0m
+[0;33mW (862962) LoRa_RX: RX Timeout[0m
+[0;33mW (868062) LoRa_RX: RX Timeout[0m
+[0;33mW (873162) LoRa_RX: RX Timeout[0m
+[0;32mI (873272) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (873272) LORA: Received: pH:5.50;RH_THEC:27.20;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (873282) LORA: Data pushed to queue[0m
+[0;32mI (873282) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.20;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.5;Temp_SW:29.4;[0m
+[0;32mI (873292) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.20,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:26:09"}[0m
+[0;32mI (873632) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (874092) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (874092) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.20,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.5,"Temp_SW":29.4,"timestamp":"2026-01-09 19:26:09"}[0m
+[0;33mW (878382) LoRa_RX: RX Timeout[0m
+[0;33mW (883482) LoRa_RX: RX Timeout[0m
+[0;33mW (888582) LoRa_RX: RX Timeout[0m
+[0;33mW (893682) LoRa_RX: RX Timeout[0m
+[0;33mW (898782) LoRa_RX: RX Timeout[0m
+[0;33mW (903882) LoRa_RX: RX Timeout[0m
+[0;33mW (908982) LoRa_RX: RX Timeout[0m
+[0;33mW (914082) LoRa_RX: RX Timeout[0m
+[0;33mW (919182) LoRa_RX: RX Timeout[0m
+[0;33mW (924282) LoRa_RX: RX Timeout[0m
+[0;33mW (929382) LoRa_RX: RX Timeout[0m
+[0;33mW (934482) LoRa_RX: RX Timeout[0m
+[0;32mI (934592) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (934592) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (934602) LORA: Data pushed to queue[0m
+[0;32mI (934602) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (934612) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:27:10"}[0m
+[0;32mI (934862) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (935332) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (935332) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:27:10"}[0m
+[0;33mW (939702) LoRa_RX: RX Timeout[0m
+[0;33mW (944802) LoRa_RX: RX Timeout[0m
+[0;33mW (949902) LoRa_RX: RX Timeout[0m
+[0;33mW (955002) LoRa_RX: RX Timeout[0m
+[0;33mW (960102) LoRa_RX: RX Timeout[0m
+[0;33mW (965202) LoRa_RX: RX Timeout[0m
+[0;33mW (970302) LoRa_RX: RX Timeout[0m
+[0;33mW (975402) LoRa_RX: RX Timeout[0m
+[0;33mW (980502) LoRa_RX: RX Timeout[0m
+[0;33mW (985602) LoRa_RX: RX Timeout[0m
+[0;33mW (990702) LoRa_RX: RX Timeout[0m
+[0;33mW (995802) LoRa_RX: RX Timeout[0m
+[0;32mI (995912) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (995912) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (995922) LORA: Data pushed to queue[0m
+[0;32mI (995922) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (995932) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:28:12"}[0m
+[0;32mI (996162) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (996592) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (996592) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:28:12"}[0m
+[0;33mW (1001022) LoRa_RX: RX Timeout[0m
+[0;33mW (1006122) LoRa_RX: RX Timeout[0m
+[0;33mW (1011222) LoRa_RX: RX Timeout[0m
+[0;33mW (1016322) LoRa_RX: RX Timeout[0m
+[0;33mW (1021422) LoRa_RX: RX Timeout[0m
+[0;33mW (1026522) LoRa_RX: RX Timeout[0m
+[0;33mW (1031622) LoRa_RX: RX Timeout[0m
+[0;33mW (1036722) LoRa_RX: RX Timeout[0m
+[0;33mW (1041822) LoRa_RX: RX Timeout[0m
+[0;33mW (1046922) LoRa_RX: RX Timeout[0m
+[0;33mW (1052022) LoRa_RX: RX Timeout[0m
+[0;33mW (1057122) LoRa_RX: RX Timeout[0m
+[0;32mI (1057232) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 9 dB[0m
+[0;32mI (1057232) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.2;Temp_SW:29.4;[0m
+[0;32mI (1057242) LORA: Data pushed to queue[0m
+[0;32mI (1057242) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.2;Temp_SW:29.4;[0m
+[0;32mI (1057252) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.2,"Temp_SW":29.4,"timestamp":"2026-01-09 19:29:13"}[0m
+[0;32mI (1057482) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1057922) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1057932) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.2,"Temp_SW":29.4,"timestamp":"2026-01-09 19:29:13"}[0m
+[0;33mW (1062342) LoRa_RX: RX Timeout[0m
+[0;33mW (1067442) LoRa_RX: RX Timeout[0m
+[0;33mW (1072542) LoRa_RX: RX Timeout[0m
+[0;33mW (1077642) LoRa_RX: RX Timeout[0m
+[0;33mW (1082742) LoRa_RX: RX Timeout[0m
+[0;33mW (1087842) LoRa_RX: RX Timeout[0m
+[0;33mW (1092942) LoRa_RX: RX Timeout[0m
+[0;33mW (1098042) LoRa_RX: RX Timeout[0m
+[0;33mW (1103142) LoRa_RX: RX Timeout[0m
+[0;33mW (1108242) LoRa_RX: RX Timeout[0m
+[0;33mW (1113342) LoRa_RX: RX Timeout[0m
+[0;33mW (1118442) LoRa_RX: RX Timeout[0m
+[0;32mI (1118552) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (1118552) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:58.0;Temp_SW:29.5;[0m
+[0;32mI (1118562) LORA: Data pushed to queue[0m
+[0;32mI (1118562) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:58.0;Temp_SW:29.5;[0m
+[0;32mI (1118582) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":58.0,"Temp_SW":29.5,"timestamp":"2026-01-09 19:30:14"}[0m
+[0;32mI (1118822) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1119292) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1119302) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":58.0,"Temp_SW":29.5,"timestamp":"2026-01-09 19:30:14"}[0m
+[0;33mW (1123662) LoRa_RX: RX Timeout[0m
+[0;33mW (1128762) LoRa_RX: RX Timeout[0m
+[0;33mW (1133862) LoRa_RX: RX Timeout[0m
+[0;33mW (1138962) LoRa_RX: RX Timeout[0m
+[0;33mW (1144062) LoRa_RX: RX Timeout[0m
+[0;33mW (1149162) LoRa_RX: RX Timeout[0m
+[0;33mW (1154262) LoRa_RX: RX Timeout[0m
+[0;33mW (1159362) LoRa_RX: RX Timeout[0m
+[0;33mW (1164462) LoRa_RX: RX Timeout[0m
+[0;33mW (1169562) LoRa_RX: RX Timeout[0m
+[0;33mW (1174662) LoRa_RX: RX Timeout[0m
+[0;33mW (1179762) LoRa_RX: RX Timeout[0m
+[0;32mI (1179872) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 9 dB[0m
+[0;32mI (1179872) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.2;Temp_SW:29.5;[0m
+[0;32mI (1179882) LORA: Data pushed to queue[0m
+[0;32mI (1179882) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.2;Temp_SW:29.5;[0m
+[0;32mI (1179902) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.2,"Temp_SW":29.5,"timestamp":"2026-01-09 19:31:16"}[0m
+[0;32mI (1180162) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1180602) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1180602) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.2,"Temp_SW":29.5,"timestamp":"2026-01-09 19:31:16"}[0m
+[0;33mW (1184982) LoRa_RX: RX Timeout[0m
+[0;33mW (1190082) LoRa_RX: RX Timeout[0m
+[0;33mW (1195182) LoRa_RX: RX Timeout[0m
+[0;33mW (1200282) LoRa_RX: RX Timeout[0m
+[0;33mW (1205382) LoRa_RX: RX Timeout[0m
+[0;33mW (1210482) LoRa_RX: RX Timeout[0m
+[0;33mW (1215582) LoRa_RX: RX Timeout[0m
+[0;33mW (1220682) LoRa_RX: RX Timeout[0m
+[0;33mW (1225782) LoRa_RX: RX Timeout[0m
+[0;33mW (1230882) LoRa_RX: RX Timeout[0m
+[0;33mW (1235982) LoRa_RX: RX Timeout[0m
+[0;33mW (1241082) LoRa_RX: RX Timeout[0m
+[0;32mI (1241202) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 9 dB[0m
+[0;32mI (1241202) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (1241212) LORA: Data pushed to queue[0m
+[0;32mI (1241212) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:58.4;Temp_SW:29.5;[0m
+[0;32mI (1241222) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:32:17"}[0m
+[0;32mI (1241472) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1241952) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1241952) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":58.4,"Temp_SW":29.5,"timestamp":"2026-01-09 19:32:17"}[0m
+[0;33mW (1246312) LoRa_RX: RX Timeout[0m
+[0;33mW (1251412) LoRa_RX: RX Timeout[0m
+[0;33mW (1256512) LoRa_RX: RX Timeout[0m
+[0;33mW (1261612) LoRa_RX: RX Timeout[0m
+[0;33mW (1266712) LoRa_RX: RX Timeout[0m
+[0;33mW (1271812) LoRa_RX: RX Timeout[0m
+[0;33mW (1276912) LoRa_RX: RX Timeout[0m
+[0;33mW (1282012) LoRa_RX: RX Timeout[0m
+[0;33mW (1287112) LoRa_RX: RX Timeout[0m
+[0;33mW (1292212) LoRa_RX: RX Timeout[0m
+[0;33mW (1297312) LoRa_RX: RX Timeout[0m
+[0;33mW (1302412) LoRa_RX: RX Timeout[0m
+[0;32mI (1302522) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (1302522) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.6;Temp_SW:29.5;[0m
+[0;32mI (1302532) LORA: Data pushed to queue[0m
+[0;32mI (1302532) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.6;Temp_SW:29.5;[0m
+[0;32mI (1302542) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.6,"Temp_SW":29.5,"timestamp":"2026-01-09 19:33:18"}[0m
+[0;32mI (1302792) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1303272) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1303272) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.6,"Temp_SW":29.5,"timestamp":"2026-01-09 19:33:18"}[0m
+[0;33mW (1307632) LoRa_RX: RX Timeout[0m
+[0;33mW (1312732) LoRa_RX: RX Timeout[0m
+[0;33mW (1317832) LoRa_RX: RX Timeout[0m
+[0;33mW (1322932) LoRa_RX: RX Timeout[0m
+[0;33mW (1328032) LoRa_RX: RX Timeout[0m
+[0;33mW (1333132) LoRa_RX: RX Timeout[0m
+[0;33mW (1338232) LoRa_RX: RX Timeout[0m
+[0;33mW (1343332) LoRa_RX: RX Timeout[0m
+[0;33mW (1348432) LoRa_RX: RX Timeout[0m
+[0;33mW (1353532) LoRa_RX: RX Timeout[0m
+[0;33mW (1358632) LoRa_RX: RX Timeout[0m
+[0;33mW (1363732) LoRa_RX: RX Timeout[0m
+[0;32mI (1363842) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (1363842) LORA: Received: pH:5.50;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.5;[0m
+[0;32mI (1363852) LORA: Data pushed to queue[0m
+[0;32mI (1363852) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.7;Temp_SW:29.5;[0m
+[0;32mI (1363872) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.5,"timestamp":"2026-01-09 19:34:20"}[0m
+[0;32mI (1364092) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1364542) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1364542) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.7,"Temp_SW":29.5,"timestamp":"2026-01-09 19:34:20"}[0m
+[0;33mW (1368952) LoRa_RX: RX Timeout[0m
+[0;33mW (1374052) LoRa_RX: RX Timeout[0m
+[0;33mW (1379152) LoRa_RX: RX Timeout[0m
+[0;33mW (1384252) LoRa_RX: RX Timeout[0m
+[0;33mW (1389352) LoRa_RX: RX Timeout[0m
+[0;33mW (1394452) LoRa_RX: RX Timeout[0m
+[0;33mW (1399552) LoRa_RX: RX Timeout[0m
+[0;33mW (1404652) LoRa_RX: RX Timeout[0m
+[0;33mW (1409752) LoRa_RX: RX Timeout[0m
+[0;33mW (1414852) LoRa_RX: RX Timeout[0m
+[0;33mW (1419952) LoRa_RX: RX Timeout[0m
+[0;33mW (1425052) LoRa_RX: RX Timeout[0m
+[0;32mI (1425162) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (1425162) LORA: Received: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.3;Temp_SW:29.6;[0m
+[0;32mI (1425172) LORA: Data pushed to queue[0m
+[0;32mI (1425172) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.3;Temp_SW:29.6;[0m
+[0;32mI (1425192) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.3,"Temp_SW":29.6,"timestamp":"2026-01-09 19:35:21"}[0m
+[0;32mI (1425412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1425842) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1425842) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.3,"Temp_SW":29.6,"timestamp":"2026-01-09 19:35:21"}[0m
+[0;33mW (1430272) LoRa_RX: RX Timeout[0m
+[0;33mW (1435372) LoRa_RX: RX Timeout[0m
+[0;33mW (1440472) LoRa_RX: RX Timeout[0m
+[0;33mW (1445572) LoRa_RX: RX Timeout[0m
+[0;33mW (1450672) LoRa_RX: RX Timeout[0m
+[0;33mW (1455772) LoRa_RX: RX Timeout[0m
+[0;33mW (1460872) LoRa_RX: RX Timeout[0m
+[0;33mW (1465972) LoRa_RX: RX Timeout[0m
+[0;33mW (1471072) LoRa_RX: RX Timeout[0m
+[0;33mW (1476172) LoRa_RX: RX Timeout[0m
+[0;33mW (1481272) LoRa_RX: RX Timeout[0m
+[0;33mW (1486372) LoRa_RX: RX Timeout[0m
+[0;32mI (1486482) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (1486482) LORA: Received: pH:5.50;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.6;[0m
+[0;32mI (1486492) LORA: Data pushed to queue[0m
+[0;32mI (1486492) FIREBASE: Processing data from queue: pH:5.50;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.4;Temp_SW:29.6;[0m
+[0;32mI (1486512) FIREBASE: JSON: {"pH":5.50,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.6,"timestamp":"2026-01-09 19:36:22"}[0m
+[0;32mI (1486762) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1487192) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1487192) FIREBASE: Payload: {"pH":5.50,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.4,"Temp_SW":29.6,"timestamp":"2026-01-09 19:36:22"}[0m
+[0;33mW (1491592) LoRa_RX: RX Timeout[0m
+[0;33mW (1496692) LoRa_RX: RX Timeout[0m
+[0;33mW (1501792) LoRa_RX: RX Timeout[0m
+[0;33mW (1506892) LoRa_RX: RX Timeout[0m
+[0;33mW (1511992) LoRa_RX: RX Timeout[0m
+[0;33mW (1517092) LoRa_RX: RX Timeout[0m
+[0;33mW (1522192) LoRa_RX: RX Timeout[0m
+[0;33mW (1527292) LoRa_RX: RX Timeout[0m
+[0;33mW (1532392) LoRa_RX: RX Timeout[0m
+[0;33mW (1537492) LoRa_RX: RX Timeout[0m
+[0;33mW (1542592) LoRa_RX: RX Timeout[0m
+[0;33mW (1547692) LoRa_RX: RX Timeout[0m
+[0;32mI (1547802) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 9 dB[0m
+[0;32mI (1547802) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.6;[0m
+[0;32mI (1547812) LORA: Data pushed to queue[0m
+[0;32mI (1547812) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.6;[0m
+[0;32mI (1547822) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.6,"timestamp":"2026-01-09 19:37:24"}[0m
+[0;32mI (1548062) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1548542) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1548542) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.6,"timestamp":"2026-01-09 19:37:24"}[0m
+[0;33mW (1552912) LoRa_RX: RX Timeout[0m
+[0;33mW (1558012) LoRa_RX: RX Timeout[0m
+[0;33mW (1563112) LoRa_RX: RX Timeout[0m
+[0;33mW (1568212) LoRa_RX: RX Timeout[0m
+[0;33mW (1573312) LoRa_RX: RX Timeout[0m
+[0;33mW (1578412) LoRa_RX: RX Timeout[0m
+[0;33mW (1583512) LoRa_RX: RX Timeout[0m
+[0;33mW (1588612) LoRa_RX: RX Timeout[0m
+[0;33mW (1593712) LoRa_RX: RX Timeout[0m
+[0;33mW (1598812) LoRa_RX: RX Timeout[0m
+[0;33mW (1603912) LoRa_RX: RX Timeout[0m
+[0;33mW (1609012) LoRa_RX: RX Timeout[0m
+[0;32mI (1609122) LoRa_RX: Packet received: 96 bytes, RSSI: -82 dBm, SNR: 10 dB[0m
+[0;32mI (1609122) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:58.0;Temp_SW:29.6;[0m
+[0;32mI (1609132) LORA: Data pushed to queue[0m
+[0;32mI (1609132) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:58.0;Temp_SW:29.6;[0m
+[0;32mI (1609152) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":58.0,"Temp_SW":29.6,"timestamp":"2026-01-09 19:38:25"}[0m
+[0;32mI (1609392) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1609862) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1609862) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":58.0,"Temp_SW":29.6,"timestamp":"2026-01-09 19:38:25"}[0m
+[0;33mW (1614232) LoRa_RX: RX Timeout[0m
+[0;33mW (1619332) LoRa_RX: RX Timeout[0m
+[0;33mW (1624432) LoRa_RX: RX Timeout[0m
+[0;33mW (1629532) LoRa_RX: RX Timeout[0m
+[0;33mW (1634632) LoRa_RX: RX Timeout[0m
+[0;33mW (1639732) LoRa_RX: RX Timeout[0m
+[0;33mW (1644832) LoRa_RX: RX Timeout[0m
+[0;33mW (1649932) LoRa_RX: RX Timeout[0m
+[0;33mW (1655032) LoRa_RX: RX Timeout[0m
+[0;33mW (1660132) LoRa_RX: RX Timeout[0m
+[0;33mW (1665232) LoRa_RX: RX Timeout[0m
+[0;33mW (1670332) LoRa_RX: RX Timeout[0m
+[0;32mI (1670442) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 9 dB[0m
+[0;32mI (1670442) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:58.1;Temp_SW:29.6;[0m
+[0;32mI (1670452) LORA: Data pushed to queue[0m
+[0;32mI (1670452) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:58.1;Temp_SW:29.6;[0m
+[0;32mI (1670472) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":58.1,"Temp_SW":29.6,"timestamp":"2026-01-09 19:39:26"}[0m
+[0;32mI (1670712) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1671192) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1671192) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":58.1,"Temp_SW":29.6,"timestamp":"2026-01-09 19:39:26"}[0m
+[0;33mW (1675552) LoRa_RX: RX Timeout[0m
+[0;33mW (1680652) LoRa_RX: RX Timeout[0m
+[0;33mW (1685752) LoRa_RX: RX Timeout[0m
+[0;33mW (1690852) LoRa_RX: RX Timeout[0m
+[0;33mW (1695952) LoRa_RX: RX Timeout[0m
+[0;33mW (1701052) LoRa_RX: RX Timeout[0m
+[0;33mW (1706152) LoRa_RX: RX Timeout[0m
+[0;33mW (1711252) LoRa_RX: RX Timeout[0m
+[0;33mW (1716352) LoRa_RX: RX Timeout[0m
+[0;33mW (1721452) LoRa_RX: RX Timeout[0m
+[0;33mW (1726552) LoRa_RX: RX Timeout[0m
+[0;33mW (1731652) LoRa_RX: RX Timeout[0m
+[0;32mI (1731762) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (1731762) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.5;[0m
+[0;32mI (1731772) LORA: Data pushed to queue[0m
+[0;32mI (1731772) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.5;[0m
+[0;32mI (1731792) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.5,"timestamp":"2026-01-09 19:40:28"}[0m
+[0;32mI (1732012) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1732452) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1732462) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.5,"timestamp":"2026-01-09 19:40:28"}[0m
+[0;33mW (1736872) LoRa_RX: RX Timeout[0m
+[0;33mW (1741972) LoRa_RX: RX Timeout[0m
+[0;33mW (1747072) LoRa_RX: RX Timeout[0m
+[0;33mW (1752172) LoRa_RX: RX Timeout[0m
+[0;33mW (1757272) LoRa_RX: RX Timeout[0m
+[0;33mW (1762372) LoRa_RX: RX Timeout[0m
+[0;33mW (1767472) LoRa_RX: RX Timeout[0m
+[0;33mW (1772572) LoRa_RX: RX Timeout[0m
+[0;33mW (1777672) LoRa_RX: RX Timeout[0m
+[0;33mW (1782772) LoRa_RX: RX Timeout[0m
+[0;33mW (1787872) LoRa_RX: RX Timeout[0m
+[0;33mW (1792972) LoRa_RX: RX Timeout[0m
+[0;32mI (1793092) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (1793092) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:57.9;Temp_SW:29.5;[0m
+[0;32mI (1793102) LORA: Data pushed to queue[0m
+[0;32mI (1793102) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.30;K:0.50;RH_SW:57.9;Temp_SW:29.5;[0m
+[0;32mI (1793122) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":57.9,"Temp_SW":29.5,"timestamp":"2026-01-09 19:41:29"}[0m
+[0;32mI (1793402) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1793882) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1793882) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.30,"K":0.50,"RH_SW":57.9,"Temp_SW":29.5,"timestamp":"2026-01-09 19:41:29"}[0m
+[0;33mW (1798202) LoRa_RX: RX Timeout[0m
+[0;33mW (1803302) LoRa_RX: RX Timeout[0m
+[0;33mW (1808402) LoRa_RX: RX Timeout[0m
+[0;33mW (1813502) LoRa_RX: RX Timeout[0m
+[0;33mW (1818602) LoRa_RX: RX Timeout[0m
+[0;33mW (1823702) LoRa_RX: RX Timeout[0m
+[0;33mW (1828802) LoRa_RX: RX Timeout[0m
+[0;33mW (1833902) LoRa_RX: RX Timeout[0m
+[0;33mW (1839002) LoRa_RX: RX Timeout[0m
+[0;33mW (1844102) LoRa_RX: RX Timeout[0m
+[0;33mW (1849202) LoRa_RX: RX Timeout[0m
+[0;33mW (1854302) LoRa_RX: RX Timeout[0m
+[0;32mI (1854412) LoRa_RX: Packet received: 96 bytes, RSSI: -85 dBm, SNR: 10 dB[0m
+[0;32mI (1854412) LORA: Received: pH:5.60;RH_THEC:27.30;Temp_THEC:27.20;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.4;[0m
+[0;32mI (1854422) LORA: Data pushed to queue[0m
+[0;32mI (1854422) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.30;Temp_THEC:27.20;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:58.1;Temp_SW:29.4;[0m
+[0;32mI (1854432) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.20,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.4,"timestamp":"2026-01-09 19:42:30"}[0m
+[0;32mI (1854672) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1855172) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1855172) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.30,"Temp_THEC":27.20,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":58.1,"Temp_SW":29.4,"timestamp":"2026-01-09 19:42:30"}[0m
+[0;33mW (1859522) LoRa_RX: RX Timeout[0m
+[0;33mW (1864622) LoRa_RX: RX Timeout[0m
+[0;33mW (1869722) LoRa_RX: RX Timeout[0m
+[0;33mW (1874822) LoRa_RX: RX Timeout[0m
+[0;33mW (1879922) LoRa_RX: RX Timeout[0m
+[0;33mW (1885022) LoRa_RX: RX Timeout[0m
+[0;33mW (1890122) LoRa_RX: RX Timeout[0m
+[0;33mW (1895222) LoRa_RX: RX Timeout[0m
+[0;33mW (1900322) LoRa_RX: RX Timeout[0m
+[0;33mW (1905422) LoRa_RX: RX Timeout[0m
+[0;33mW (1910522) LoRa_RX: RX Timeout[0m
+[0;33mW (1915622) LoRa_RX: RX Timeout[0m
+[0;32mI (1915732) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (1915732) LORA: Received: pH:5.60;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.1;Temp_SW:29.5;[0m
+[0;32mI (1915742) LORA: Data pushed to queue[0m
+[0;32mI (1915742) FIREBASE: Processing data from queue: pH:5.60;RH_THEC:27.40;Temp_THEC:27.30;EC_THEC:0.00;N:0.00;P:1.40;K:0.60;RH_SW:58.1;Temp_SW:29.5;[0m
+[0;32mI (1915762) FIREBASE: JSON: {"pH":5.60,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.1,"Temp_SW":29.5,"timestamp":"2026-01-09 19:43:32"}[0m
+[0;32mI (1915992) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (1916432) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (1916432) FIREBASE: Payload: {"pH":5.60,"RH_THEC":27.40,"Temp_THEC":27.30,"EC_THEC":0.00,"N":0.00,"P":1.40,"K":0.60,"RH_SW":58.1,"Temp_SW":29.5,"timestamp":"2026-01-09 19:43:32"}[0m
+[0;33mW (1920842) LoRa_RX: RX Timeout[0m
+[0;33mW (1925942) LoRa_RX: RX Timeout[0m
+[0;33mW (1931042) LoRa_RX: RX Timeout[0m
+[0;33mW (1936142) LoRa_RX: RX Timeout[0m
+[0;33mW (1941242) LoRa_RX: RX Timeout[0m
+[0;33mW (1946342) LoRa_RX: RX Timeout[0m
+[0;33mW (1951442) LoRa_RX: RX Timeout[0m

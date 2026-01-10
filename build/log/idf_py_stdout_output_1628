@@ -1,0 +1,1017 @@
+Command: D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\esp\Espressif\frameworks\esp-idf-v5.5\tools/idf_monitor.py -p COM5 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 D:\IOT_AGRI\Gateway_IOT\build\Gateway_IOT.elf D:\IOT_AGRI\Gateway_IOT\build\bootloader\bootloader.elf --force-color -m 'D:\esp\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\esp\Espressif\frameworks\esp-idf-v5.5\tools\idf.py' '-p' 'COM5'
+[0;32mI (126) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40382316
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37638h (226872) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0004c1e4 vaddr=40374000 size=03e34h ( 15924) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac66ch (706156) map[0m
+[0;32mI (262) esp_image: segment 4: paddr=000fc694 vaddr=40377e34 size=14618h ( 83480) load[0m
+[0;32mI (280) esp_image: segment 5: paddr=00110cb4 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (290) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (290) boot: Disabling RNG early entropy source...[0m
+[0;32mI (300) cpu_start: Multicore app[0m
+[0;32mI (309) cpu_start: Pro cpu start user code[0m
+[0;32mI (310) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (310) app_init: Application information:[0m
+[0;32mI (310) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (314) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (318) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (323) app_init: ELF file SHA256:  0dd92ac3e...[0m
+[0;32mI (328) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (331) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (349) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (354) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (360) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: gd[0m
+[0;32mI (373) spi_flash: flash io: dio[0m
+[0;33mW (376) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (389) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (395) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (402) main_task: Started on CPU0[0m
+[0;32mI (412) main_task: Calling app_main()[0m
+[0;32mI (412) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (442) pp: pp rom version: e7ae62f[0m
+[0;32mI (442) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (452) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (462) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (462) wifi:wifi certification version: v7.0[0m
+[0;32mI (462) wifi:config NVS flash: enabled[0m
+[0;32mI (462) wifi:config nano formatting: disabled[0m
+[0;32mI (472) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (472) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (472) wifi:Init management short buffer num: 32[0m
+[0;32mI (482) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (482) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (492) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (492) wifi:Init static rx buffer num: 10[0m
+[0;32mI (492) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (502) wifi_init: rx ba win: 6[0m
+[0;32mI (502) wifi_init: accept mbox: 6[0m
+[0;32mI (502) wifi_init: tcpip mbox: 32[0m
+[0;32mI (512) wifi_init: udp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp tx win: 5760[0m
+[0;32mI (522) wifi_init: tcp rx win: 5760[0m
+[0;32mI (522) wifi_init: tcp mss: 1440[0m
+[0;32mI (522) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (532) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (542) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (572) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (572) wifi:enable tsf[0m
+[0;32mI (582) wifi:Total power save buffer number: 16[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (592) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (602) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (602) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (622) AP_WEB: HTTP server started[0m
+[0;32mI (622) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (622) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (632) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (632) AP_WEB: =================================[0m
+[0;32mI (632) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (642) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (642) AP_WEB: Portal Ready[0m
+[0;32mI (642) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (652) wifi:I (652) LoRa_RX: LoRa initialized successfully[0m
+state: assoc -> run (0x10)I (652) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34
+
+[0;32mI (662) LORA: LoRa RX task started[0m
+[0;32mI (652) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (672) AP_WEB: =================================[0m
+[0;32mI (672) main_task: Returned from app_main()[0m
+[0;32mI (682) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (692) wifi:security: WPA2-PSK, phy: bgn, rssi: -44[0m
+[0;32mI (692) wifi:pm start, type: 1[0m
+
+[0;32mI (692) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (702) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (712) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (732) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3912) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3912) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (3912) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (3912) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (3922) AP_WEB: Initializing SNTP for time sync...[0m
+[0;32mI (4052) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 10 dB[0m
+[0;32mI (4052) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (4062) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:46:20"}[0m
+[0;32mI (4422) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (4842) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (4842) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:46:20"}[0m
+[0;33mW (9952) LoRa_RX: RX Timeout[0m
+[0;32mI (14272) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (14272) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (14282) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:14"}[0m
+[0;32mI (14522) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (14992) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (14992) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:14"}[0m
+[0;33mW (20102) LoRa_RX: RX Timeout[0m
+[0;32mI (24512) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (24512) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (24522) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:47:24"}[0m
+[0;32mI (24742) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (25172) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (25172) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:47:24"}[0m
+[0;33mW (30282) LoRa_RX: RX Timeout[0m
+[0;32mI (34722) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 9 dB[0m
+[0;32mI (34722) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.10;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (34732) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.10,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:34"}[0m
+[0;32mI (34962) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (35402) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (35402) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.10,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:34"}[0m
+[0;33mW (40522) LoRa_RX: RX Timeout[0m
+[0;32mI (44942) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (44942) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (44952) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:44"}[0m
+[0;32mI (45172) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (45602) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (45602) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:44"}[0m
+[0;33mW (50712) LoRa_RX: RX Timeout[0m
+[0;32mI (55162) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 11 dB[0m
+[0;32mI (55162) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.2;Temp_SW:29.4;[0m
+[0;32mI (55172) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:55"}[0m
+[0;32mI (55412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (55892) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (55892) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:47:55"}[0m
+[0;33mW (61002) LoRa_RX: RX Timeout[0m
+[0;32mI (65382) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (65382) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.3;Temp_SW:29.5;[0m
+[0;32mI (65392) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.3,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:05"}[0m
+[0;32mI (65612) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (66042) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (66042) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.3,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:05"}[0m
+[0;33mW (71162) LoRa_RX: RX Timeout[0m
+[0;32mI (75602) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (75602) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.2;Temp_SW:29.4;[0m
+[0;32mI (75612) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:48:15"}[0m
+[0;32mI (75832) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (76272) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (76272) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:48:15"}[0m
+[0;33mW (81382) LoRa_RX: RX Timeout[0m
+[0;32mI (85822) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (85822) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (85832) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:25"}[0m
+[0;32mI (86052) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (86482) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (86492) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:25"}[0m
+[0;33mW (91602) LoRa_RX: RX Timeout[0m
+[0;32mI (96042) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (96042) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (96052) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:36"}[0m
+[0;32mI (96292) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (96992) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (96992) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:36"}[0m
+[0;33mW (102102) LoRa_RX: RX Timeout[0m
+[0;32mI (106262) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (106262) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.04;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (106272) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.04,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:46"}[0m
+[0;32mI (106522) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (106992) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (106992) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.04,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:48:46"}[0m
+[0;33mW (112102) LoRa_RX: RX Timeout[0m
+[0;32mI (116482) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (116482) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (116492) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:48:56"}[0m
+[0;32mI (116712) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (117152) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (117162) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:48:56"}[0m
+[0;33mW (122272) LoRa_RX: RX Timeout[0m
+[0;32mI (126702) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (126702) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (126712) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:49:06"}[0m
+[0;32mI (126932) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (127372) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (127372) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:49:06"}[0m
+[0;33mW (132482) LoRa_RX: RX Timeout[0m
+[0;32mI (136922) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (136922) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.10;EC_THEC:0.00;N:0.00;P:2.00;K:1.20;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (136932) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.10,"EC_THEC":0.00,"N":0.00,"P":2.00,"K":1.20,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:49:16"}[0m
+[0;32mI (137172) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (137652) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (137652) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.10,"EC_THEC":0.00,"N":0.00,"P":2.00,"K":1.20,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:49:16"}[0m
+[0;33mW (142762) LoRa_RX: RX Timeout[0m
+[0;32mI (147142) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (147142) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (147152) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:27"}[0m
+[0;32mI (147382) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (147832) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (147832) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:27"}[0m
+[0;33mW (152952) LoRa_RX: RX Timeout[0m
+[0;32mI (157362) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 10 dB[0m
+[0;32mI (157362) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (157372) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:49:37"}[0m
+
+***ERROR*** A stack overflow in task lora_rx_task has been detected.
+
+
+Backtrace: 0x40375c99:0x3fcb5110 0x4037d1f9:0x3fcb5130 0x4037e09a:0x3fcb5150 0x4037f613:0x3fcb51d0 0x4037e160:0x3fcb51f0 0x4037e156:0x3fcb5210 0x4203a189:0x00060b23 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 0dd92ac3e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42065608
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37638h (226872) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0004c1e4 vaddr=40374000 size=03e34h ( 15924) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac66ch (706156) map[0m
+[0;32mI (262) esp_image: segment 4: paddr=000fc694 vaddr=40377e34 size=14618h ( 83480) load[0m
+[0;32mI (281) esp_image: segment 5: paddr=00110cb4 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (291) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (291) boot: Disabling RNG early entropy source...[0m
+[0;32mI (301) cpu_start: Multicore app[0m
+[0;32mI (310) cpu_start: Pro cpu start user code[0m
+[0;32mI (310) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (310) app_init: Application information:[0m
+[0;32mI (310) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (314) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (319) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (324) app_init: ELF file SHA256:  0dd92ac3e...[0m
+[0;32mI (328) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (332) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (355) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (360) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: gd[0m
+[0;32mI (374) spi_flash: flash io: dio[0m
+[0;33mW (377) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (389) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (395) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (402) main_task: Started on CPU0[0m
+[0;32mI (412) main_task: Calling app_main()[0m
+[0;32mI (412) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (442) pp: pp rom version: e7ae62f[0m
+[0;32mI (442) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (452) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (462) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (462) wifi:wifi certification version: v7.0[0m
+[0;32mI (462) wifi:config NVS flash: enabled[0m
+[0;32mI (462) wifi:config nano formatting: disabled[0m
+[0;32mI (472) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (472) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (472) wifi:Init management short buffer num: 32[0m
+[0;32mI (482) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (482) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (492) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (492) wifi:Init static rx buffer num: 10[0m
+[0;32mI (492) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (502) wifi_init: rx ba win: 6[0m
+[0;32mI (502) wifi_init: accept mbox: 6[0m
+[0;32mI (502) wifi_init: tcpip mbox: 32[0m
+[0;32mI (512) wifi_init: udp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp tx win: 5760[0m
+[0;32mI (522) wifi_init: tcp rx win: 5760[0m
+[0;32mI (522) wifi_init: tcp mss: 1440[0m
+[0;32mI (522) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (532) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (542) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (582) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (582) wifi:enable tsf[0m
+[0;32mI (592) wifi:Total power save buffer number: 16[0m
+[0;32mI (592) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (592) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (592) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (592) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (612) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (612) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (622) AP_WEB: HTTP server started[0m
+[0;32mI (632) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (632) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (632) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (642) AP_WEB: =================================[0m
+[0;32mI (642) AP_WEB: Portal Ready[0m
+[0;32mI (642) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (652) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (652) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (652) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (662) LoRa_RX: LoRa initialized successfully[0m
+[0;32mI (662) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (662) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34[0m
+[0;32mI (682) LORA: LoRa RX task started[0m
+[0;32mI (682) AP_WEB: =================================[0m
+[0;32mI (682) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (692) wifi:security: WPA2-PSK, phy: bgn, rssi: -42[0m
+[0;32mI (702) wifi:pm start, type: 1[0m
+
+[0;32mI (702) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (712) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (722) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (722) main_task: Returned from app_main()[0m
+[0;32mI (722) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (4052) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (4052) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (4052) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (4052) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (4062) AP_WEB: Initializing SNTP for time sync...[0m
+[0;33mW (5682) LoRa_RX: RX Timeout[0m
+[0;32mI (9952) LoRa_RX: Packet received: 96 bytes, RSSI: -89 dBm, SNR: 10 dB[0m
+[0;32mI (9952) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.3;Temp_SW:29.4;[0m
+[0;32mI (9962) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.3,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:47"}[0m
+[0;32mI (10202) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10692) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (10692) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.3,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:47"}[0m
+[0;33mW (15802) LoRa_RX: RX Timeout[0m
+[0;32mI (20172) LoRa_RX: Packet received: 96 bytes, RSSI: -89 dBm, SNR: 10 dB[0m
+[0;32mI (20172) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.2;Temp_SW:29.4;[0m
+[0;32mI (20182) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:57"}[0m
+[0;32mI (20402) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (20822) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (20822) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.2,"Temp_SW":29.4,"timestamp":"2026-01-09 16:49:57"}[0m
+[0;33mW (25932) LoRa_RX: RX Timeout[0m
+[0;32mI (30392) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 10 dB[0m
+[0;32mI (30392) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.2;Temp_SW:29.5;[0m
+[0;32mI (30402) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:08"}[0m
+[0;32mI (30652) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (31122) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (31122) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:08"}[0m
+[0;33mW (36242) LoRa_RX: RX Timeout[0m
+[0;32mI (40612) LoRa_RX: Packet received: 96 bytes, RSSI: -88 dBm, SNR: 10 dB[0m
+[0;32mI (40612) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (40622) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:18"}[0m
+[0;32mI (40842) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (41272) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (41272) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:18"}[0m
+[0;33mW (46392) LoRa_RX: RX Timeout[0m
+[0;32mI (50832) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (50832) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (50842) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:28"}[0m
+[0;32mI (51052) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (51492) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (51492) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:28"}[0m
+[0;33mW (56602) LoRa_RX: RX Timeout[0m
+[0;32mI (61052) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (61052) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (61062) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:38"}[0m
+[0;32mI (61312) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (61802) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (61802) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:38"}[0m
+[0;33mW (66922) LoRa_RX: RX Timeout[0m
+[0;32mI (71272) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (71272) LORA: Received: pH:5.10;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (71282) LORA: JSON: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:50:48"}[0m
+[0;32mI (71502) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (71922) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (71922) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:50:48"}[0m
+[0;33mW (77032) LoRa_RX: RX Timeout[0m
+[0;32mI (81492) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (81492) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (81502) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:59"}[0m
+[0;32mI (81742) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (82202) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (82202) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:50:59"}[0m
+[0;33mW (87312) LoRa_RX: RX Timeout[0m
+[0;32mI (91712) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (91712) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.2;Temp_SW:29.5;[0m
+[0;32mI (91722) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:09"}[0m
+[0;32mI (91952) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (92402) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (92402) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.2,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:09"}[0m
+[0;33mW (97512) LoRa_RX: RX Timeout[0m
+[0;32mI (101932) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 9 dB[0m
+[0;32mI (101932) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:55.2;Temp_SW:29.5;[0m
+[0;32mI (101942) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.2,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:19"}[0m
+
+***ERROR*** A stack overflow in task lora_rx_task has been detected.
+
+
+Backtrace: 0x40375c99:0x3fcb5100 0x4037d1f9:0x3fcb5120 0x4037e09a:0x3fcb5140 0x4037f613:0x3fcb51c0 0x4037e160:0x3fcb51e0 0x4037e156:0x3fcb5200 0x4203a189:0x00060123 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 0dd92ac3e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b002
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37638h (226872) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0004c1e4 vaddr=40374000 size=03e34h ( 15924) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac66ch (706156) map[0m
+[0;32mI (262) esp_image: segment 4: paddr=000fc694 vaddr=40377e34 size=14618h ( 83480) load[0m
+[0;32mI (281) esp_image: segment 5: paddr=00110cb4 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (291) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (291) boot: Disabling RNG early entropy source...[0m
+[0;32mI (301) cpu_start: Multicore app[0m
+[0;32mI (310) cpu_start: Pro cpu start user code[0m
+[0;32mI (310) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (310) app_init: Application information:[0m
+[0;32mI (310) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (314) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (319) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (324) app_init: ELF file SHA256:  0dd92ac3e...[0m
+[0;32mI (328) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (332) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (355) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (360) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: gd[0m
+[0;32mI (374) spi_flash: flash io: dio[0m
+[0;33mW (377) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (389) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (395) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (402) main_task: Started on CPU0[0m
+[0;32mI (412) main_task: Calling app_main()[0m
+[0;32mI (412) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (442) pp: pp rom version: e7ae62f[0m
+[0;32mI (442) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (452) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (462) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (462) wifi:wifi certification version: v7.0[0m
+[0;32mI (462) wifi:config NVS flash: enabled[0m
+[0;32mI (462) wifi:config nano formatting: disabled[0m
+[0;32mI (472) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (472) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (472) wifi:Init management short buffer num: 32[0m
+[0;32mI (482) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (482) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (492) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (492) wifi:Init static rx buffer num: 10[0m
+[0;32mI (492) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (502) wifi_init: rx ba win: 6[0m
+[0;32mI (502) wifi_init: accept mbox: 6[0m
+[0;32mI (502) wifi_init: tcpip mbox: 32[0m
+[0;32mI (512) wifi_init: udp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp tx win: 5760[0m
+[0;32mI (522) wifi_init: tcp rx win: 5760[0m
+[0;32mI (522) wifi_init: tcp mss: 1440[0m
+[0;32mI (522) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (532) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (542) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (572) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (572) wifi:enable tsf[0m
+[0;32mI (582) wifi:Total power save buffer number: 16[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (592) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (592) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (602) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (602) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (622) AP_WEB: HTTP server started[0m
+[0;32mI (622) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (622) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (632) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (632) AP_WEB: =================================[0m
+[0;32mI (632) AP_WEB: Portal Ready[0m
+[0;32mI (642) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (642) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (642) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (652) wifi:I (652) LoRa_RX: LoRa initialized successfully[0m
+state: assoc -> run (0x10)I (652) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34
+
+[0;32mI (662) LORA: LoRa RX task started[0m
+[0;32mI (652) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (672) AP_WEB: =================================[0m
+[0;32mI (682) main_task: Returned from app_main()[0m
+[0;32mI (682) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (692) wifi:security: WPA2-PSK, phy: bgn, rssi: -43[0m
+[0;32mI (692) wifi:pm start, type: 1[0m
+
+[0;32mI (692) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (702) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (712) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (722) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4022) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (4022) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (4022) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (4022) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (4032) AP_WEB: Initializing SNTP for time sync...[0m
+[0;33mW (5672) LoRa_RX: RX Timeout[0m
+[0;32mI (9982) LoRa_RX: Packet received: 96 bytes, RSSI: -86 dBm, SNR: 10 dB[0m
+[0;32mI (9982) LORA: Received: pH:5.10;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (9992) LORA: JSON: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:29"}[0m
+[0;32mI (10222) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10672) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (10672) FIREBASE: Payload: {"pH":5.10,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:29"}[0m
+[0;33mW (15782) LoRa_RX: RX Timeout[0m
+[0;32mI (20202) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (20202) LORA: Received: pH:5.00;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (20212) LORA: JSON: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:40"}[0m
+[0;32mI (20462) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (20952) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (20952) FIREBASE: Payload: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:40"}[0m
+[0;33mW (26062) LoRa_RX: RX Timeout[0m
+[0;32mI (30422) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (30422) LORA: Received: pH:5.00;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (30432) LORA: JSON: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:51:50"}[0m
+
+***ERROR*** A stack overflow in task lora_rx_task has been detected.
+
+
+Backtrace: 0x40375c99:0x3fcb4e70 0x4037d1f9:0x3fcb4e90 0x4037e09a:0x3fcb4eb0 0x4037f613:0x3fcb4f30 0x4037e160:0x3fcb4f50 0x4037e156:0x7070612f |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 0dd92ac3e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40375bd8
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37638h (226872) map[0m
+[0;32mI (125) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0004c1e4 vaddr=40374000 size=03e34h ( 15924) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac66ch (706156) map[0m
+[0;32mI (261) esp_image: segment 4: paddr=000fc694 vaddr=40377e34 size=14618h ( 83480) load[0m
+[0;32mI (280) esp_image: segment 5: paddr=00110cb4 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (290) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (290) boot: Disabling RNG early entropy source...[0m
+[0;32mI (300) cpu_start: Multicore app[0m
+[0;32mI (309) cpu_start: Pro cpu start user code[0m
+[0;32mI (309) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (309) app_init: Application information:[0m
+[0;32mI (309) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (313) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (318) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (323) app_init: ELF file SHA256:  0dd92ac3e...[0m
+[0;32mI (327) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (331) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (342) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (349) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (354) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (359) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (364) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (370) spi_flash: detected chip: gd[0m
+[0;32mI (373) spi_flash: flash io: dio[0m
+[0;33mW (376) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (388) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (394) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (401) main_task: Started on CPU0[0m
+[0;32mI (411) main_task: Calling app_main()[0m
+[0;32mI (411) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (441) pp: pp rom version: e7ae62f[0m
+[0;32mI (441) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (451) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (461) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (461) wifi:wifi certification version: v7.0[0m
+[0;32mI (461) wifi:config NVS flash: enabled[0m
+[0;32mI (461) wifi:config nano formatting: disabled[0m
+[0;32mI (471) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (471) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (471) wifi:Init management short buffer num: 32[0m
+[0;32mI (481) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (481) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (491) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (491) wifi:Init static rx buffer num: 10[0m
+[0;32mI (491) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (501) wifi_init: rx ba win: 6[0m
+[0;32mI (501) wifi_init: accept mbox: 6[0m
+[0;32mI (501) wifi_init: tcpip mbox: 32[0m
+[0;32mI (511) wifi_init: udp mbox: 6[0m
+[0;32mI (511) wifi_init: tcp mbox: 6[0m
+[0;32mI (511) wifi_init: tcp tx win: 5760[0m
+[0;32mI (521) wifi_init: tcp rx win: 5760[0m
+[0;32mI (521) wifi_init: tcp mss: 1440[0m
+[0;32mI (521) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (531) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (541) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (571) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (571) wifi:enable tsf[0m
+[0;32mI (581) wifi:Total power save buffer number: 16[0m
+[0;32mI (581) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (581) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (581) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (591) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (601) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (601) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (621) AP_WEB: HTTP server started[0m
+[0;32mI (621) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (621) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (631) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (631) AP_WEB: =================================[0m
+[0;32mI (631) AP_WEB: Portal Ready[0m
+[0;32mI (641) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (641) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (641) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (651) LoRa_RX: LoRa initialized successfully[0m
+[0;32mI (651) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (661) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34[0m
+[0;32mI (661) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (661) LORA: LoRa RX task started[0m
+[0;32mI (671) AP_WEB: =================================[0m
+[0;32mI (681) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (681) wifi:security: WPA2-PSK, phy: bgn, rssi: -44[0m
+[0;32mI (691) wifi:pm start, type: 1[0m
+
+[0;32mI (691) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (701) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (711) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (671) main_task: Returned from app_main()[0m
+[0;32mI (731) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3921) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3921) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (3921) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (3921) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (3931) AP_WEB: Initializing SNTP for time sync...[0m
+[0;33mW (5671) LoRa_RX: RX Timeout[0m
+[0;32mI (10041) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (10041) LORA: Received: pH:5.00;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.02;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (10051) LORA: JSON: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.02,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:00"}[0m
+[0;32mI (10281) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10711) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (10711) FIREBASE: Payload: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.02,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:00"}[0m
+[0;33mW (15821) LoRa_RX: RX Timeout[0m
+[0;32mI (20261) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (20261) LORA: Received: pH:5.00;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (20271) LORA: JSON: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:10"}[0m
+[0;32mI (20531) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (20961) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (20961) FIREBASE: Payload: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:10"}[0m
+[0;33mW (26071) LoRa_RX: RX Timeout[0m
+[0;32mI (30491) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 9 dB[0m
+[0;32mI (30491) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (30501) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:20"}[0m
+
+***ERROR*** A stack overflow in task lora_rx_task has been detected.
+
+
+Backtrace: 0x40375c99:0x3fcb5100 0x4037d1f9:0x3fcb5120 0x4037e09a:0x3fcb5140 0x4037f613:0x3fcb51c0 0x4037e160:0x3fcb51e0 0x4037e156:0x3fcb5200 0x4203a189:0x00060523 |<-CORRUPTED
+
+
+
+
+ELF file SHA256: 0dd92ac3e
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b002
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x159c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f48
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Jan  9 2026 16:46:32[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=37638h (226872) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=00047660 vaddr=3fc9c500 size=04b7ch ( 19324) load[0m
+[0;32mI (130) esp_image: segment 2: paddr=0004c1e4 vaddr=40374000 size=03e34h ( 15924) load[0m
+[0;32mI (134) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=ac66ch (706156) map[0m
+[0;32mI (262) esp_image: segment 4: paddr=000fc694 vaddr=40377e34 size=14618h ( 83480) load[0m
+[0;32mI (281) esp_image: segment 5: paddr=00110cb4 vaddr=600fe000 size=00020h (    32) load[0m
+[0;32mI (291) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (291) boot: Disabling RNG early entropy source...[0m
+[0;32mI (301) cpu_start: Multicore app[0m
+[0;32mI (310) cpu_start: Pro cpu start user code[0m
+[0;32mI (310) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (310) app_init: Application information:[0m
+[0;32mI (310) app_init: Project name:     Gateway_IOT[0m
+[0;32mI (314) app_init: App version:      c8fe593-dirty[0m
+[0;32mI (319) app_init: Compile time:     Jan  9 2026 16:46:16[0m
+[0;32mI (324) app_init: ELF file SHA256:  0dd92ac3e...[0m
+[0;32mI (328) app_init: ESP-IDF:          v5.5[0m
+[0;32mI (332) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (335) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (339) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FCA5400 len 00044310 (272 KiB): RAM[0m
+[0;32mI (355) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (360) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (365) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (371) spi_flash: detected chip: gd[0m
+[0;32mI (374) spi_flash: flash io: dio[0m
+[0;33mW (377) spi_flash: Detected size(16384k) larger than the size in the binary image header(4096k). Using the size in the binary image header.[0m
+[0;32mI (389) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (395) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (402) main_task: Started on CPU0[0m
+[0;32mI (412) main_task: Calling app_main()[0m
+[0;32mI (412) AP_WEB: Starting WiFi Config Portal[0m
+[0;32mI (442) pp: pp rom version: e7ae62f[0m
+[0;32mI (442) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (452) wifi:wifi driver task: 3fced764, prio:23, stack:6656, core=0[0m
+[0;32mI (462) wifi:wifi firmware version: f3dbad7[0m
+[0;32mI (462) wifi:wifi certification version: v7.0[0m
+[0;32mI (462) wifi:config NVS flash: enabled[0m
+[0;32mI (462) wifi:config nano formatting: disabled[0m
+[0;32mI (472) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (472) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (472) wifi:Init management short buffer num: 32[0m
+[0;32mI (482) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (482) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (492) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (492) wifi:Init static rx buffer num: 10[0m
+[0;32mI (492) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (502) wifi_init: rx ba win: 6[0m
+[0;32mI (502) wifi_init: accept mbox: 6[0m
+[0;32mI (502) wifi_init: tcpip mbox: 32[0m
+[0;32mI (512) wifi_init: udp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp mbox: 6[0m
+[0;32mI (512) wifi_init: tcp tx win: 5760[0m
+[0;32mI (522) wifi_init: tcp rx win: 5760[0m
+[0;32mI (522) wifi_init: tcp mss: 1440[0m
+[0;32mI (522) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (532) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (542) phy_init: phy_version 701,f4f1da3a,Mar  3 2025,15:50:10[0m
+[0;32mI (572) wifi:mode : sta (e4:b0:63:be:0c:e4) + softAP (e4:b0:63:be:0c:e5)[0m
+[0;32mI (572) wifi:enable tsf[0m
+[0;32mI (582) wifi:Total power save buffer number: 16[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) wifi:Init max length of beacon: 752/752[0m
+[0;32mI (582) AP_WEB: APSTA started (AP SSID: BK_IOT_26)[0m
+[0;32mI (592) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1[0m
+[0;32mI (602) AP_WEB: Found saved WiFi: Quy tang 5, attempting auto-connect...[0m
+[0;33mW (602) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (622) AP_WEB: HTTP server started[0m
+[0;32mI (622) wifi:ap channel adjust o:1,1 n:3,1[0m
+[0;32mI (622) wifi:new:<3,1>, old:<1,1>, ap:<3,1>, sta:<3,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (632) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (632) AP_WEB: =================================[0m
+[0;32mI (632) AP_WEB: Portal Ready[0m
+[0;32mI (642) LoRa_RX: LoRa SX1278 Version: 0x12[0m
+[0;32mI (642) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (642) AP_WEB: AP SSID: BK_IOT_26  PASS: Bkiot@2024[0m
+[0;32mI (652) LoRa_RX: LoRa initialized successfully[0m
+[0;32mI (652) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (662) LoRa_RX: Frequency: 433.175 MHz, BW: 125 kHz, SF: 7, CR: 4/5, Sync: 0x34[0m
+[0;32mI (662) AP_WEB: Browse: http://192.168.4.1[0m
+[0;32mI (662) LORA: LoRa RX task started[0m
+[0;32mI (672) AP_WEB: =================================[0m
+[0;32mI (682) main_task: Returned from app_main()[0m
+[0;32mI (682) wifi:connected with Quy tang 5, aid = 8, channel 3, 40U, bssid = 48:96:d9:60:b4:d0[0m
+[0;32mI (692) wifi:security: WPA2-PSK, phy: bgn, rssi: -45[0m
+[0;32mI (692) wifi:pm start, type: 1[0m
+
+[0;32mI (692) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (702) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (712) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (722) wifi:<ba-add>idx:0 (ifx:0, 48:96:d9:60:b4:d0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (3972) esp_netif_handlers: sta ip: 192.168.1.210, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (3972) AP_WEB: Got IP: 192.168.1.210[0m
+[0;32mI (3972) AP_WEB: Saved WiFi credentials to NVS[0m
+[0;32mI (3972) AP_WEB: WiFi connected successfully to SSID: Quy tang 5[0m
+[0;32mI (3982) AP_WEB: Initializing SNTP for time sync...[0m
+[0;33mW (5672) LoRa_RX: RX Timeout[0m
+[0;32mI (9962) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (9962) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (9972) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:31"}[0m
+[0;32mI (10202) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10622) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (10622) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:31"}[0m
+[0;33mW (15732) LoRa_RX: RX Timeout[0m
+[0;32mI (20182) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (20182) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.4;[0m
+[0;32mI (20192) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:52:41"}[0m
+[0;32mI (20412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (20832) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (20832) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.4,"timestamp":"2026-01-09 16:52:41"}[0m
+[0;33mW (25942) LoRa_RX: RX Timeout[0m
+[0;32mI (30402) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (30402) LORA: Received: pH:4.80;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.1;Temp_SW:29.5;[0m
+[0;32mI (30412) LORA: JSON: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:51"}[0m
+[0;32mI (30632) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (31082) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (31082) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.1,"Temp_SW":29.5,"timestamp":"2026-01-09 16:52:51"}[0m
+[0;33mW (36192) LoRa_RX: RX Timeout[0m
+[0;32mI (40622) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (40622) LORA: Received: pH:4.70;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:55.0;Temp_SW:29.4;[0m
+[0;32mI (40632) LORA: JSON: {"pH":4.70,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":55.0,"Temp_SW":29.4,"timestamp":"2026-01-09 16:53:01"}[0m
+[0;32mI (40872) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (41352) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (41352) FIREBASE: Payload: {"pH":4.70,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.80,"K":1.00,"RH_SW":55.0,"Temp_SW":29.4,"timestamp":"2026-01-09 16:53:01"}[0m
+[0;33mW (46462) LoRa_RX: RX Timeout[0m
+[0;32mI (50842) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (50842) LORA: Received: pH:4.50;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (50852) LORA: JSON: {"pH":4.50,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:11"}[0m
+[0;32mI (51092) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (51662) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (51662) FIREBASE: Payload: {"pH":4.50,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:11"}[0m
+[0;33mW (56772) LoRa_RX: RX Timeout[0m
+[0;32mI (61062) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (61062) LORA: Received: pH:4.60;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.9;Temp_SW:29.5;[0m
+[0;32mI (61072) LORA: JSON: {"pH":4.60,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:22"}[0m
+[0;32mI (61292) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (61722) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (61722) FIREBASE: Payload: {"pH":4.60,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:22"}[0m
+[0;33mW (66842) LoRa_RX: RX Timeout[0m
+[0;32mI (71282) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (71282) LORA: Received: pH:4.60;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.9;Temp_SW:29.5;[0m
+[0;32mI (71292) LORA: JSON: {"pH":4.60,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:32"}[0m
+[0;32mI (71532) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (72012) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (72012) FIREBASE: Payload: {"pH":4.60,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:32"}[0m
+[0;33mW (77122) LoRa_RX: RX Timeout[0m
+[0;32mI (81502) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (81502) LORA: Received: pH:4.60;RH_THEC:27.80;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (81512) LORA: JSON: {"pH":4.60,"RH_THEC":27.80,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:42"}[0m
+[0;32mI (81752) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (82212) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (82212) FIREBASE: Payload: {"pH":4.60,"RH_THEC":27.80,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:42"}[0m
+[0;33mW (87322) LoRa_RX: RX Timeout[0m
+[0;32mI (91722) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (91722) LORA: Received: pH:4.70;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (91732) LORA: JSON: {"pH":4.70,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:52"}[0m
+[0;32mI (91972) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (92452) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (92452) FIREBASE: Payload: {"pH":4.70,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:53:52"}[0m
+[0;33mW (97562) LoRa_RX: RX Timeout[0m
+[0;32mI (101942) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (101942) LORA: Received: pH:4.80;RH_THEC:27.60;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (101952) LORA: JSON: {"pH":4.80,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:03"}[0m
+[0;32mI (102172) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (102612) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (102612) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.60,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:03"}[0m
+[0;33mW (107722) LoRa_RX: RX Timeout[0m
+[0;32mI (112162) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (112162) LORA: Received: pH:4.70;RH_THEC:27.80;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.9;Temp_SW:29.5;[0m
+[0;32mI (112172) LORA: JSON: {"pH":4.70,"RH_THEC":27.80,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:13"}[0m
+[0;32mI (112412) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (112882) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (112882) FIREBASE: Payload: {"pH":4.70,"RH_THEC":27.80,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:13"}[0m
+[0;33mW (117992) LoRa_RX: RX Timeout[0m
+[0;32mI (122382) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (122382) LORA: Received: pH:4.80;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (122392) LORA: JSON: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:23"}[0m
+[0;32mI (122612) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (123042) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (123042) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:23"}[0m
+[0;33mW (128162) LoRa_RX: RX Timeout[0m
+[0;32mI (132592) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 11 dB[0m
+[0;32mI (132592) LORA: Received: pH:4.80;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:55.0;Temp_SW:29.5;[0m
+[0;32mI (132602) LORA: JSON: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:33"}[0m
+[0;32mI (132822) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (133252) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (133252) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":55.0,"Temp_SW":29.5,"timestamp":"2026-01-09 16:54:33"}[0m
+[0;33mW (138362) LoRa_RX: RX Timeout[0m
+[0;32mI (142822) LoRa_RX: Packet received: 96 bytes, RSSI: -83 dBm, SNR: 10 dB[0m
+[0;32mI (142822) LORA: Received: pH:4.80;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.8;Temp_SW:29.4;[0m
+[0;32mI (142832) LORA: JSON: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:54:43"}[0m
+[0;32mI (143072) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (143542) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (143542) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:54:43"}[0m
+[0;33mW (148662) LoRa_RX: RX Timeout[0m
+[0;32mI (153032) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (153032) LORA: Received: pH:4.80;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.8;Temp_SW:29.4;[0m
+[0;32mI (153042) LORA: JSON: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:54:54"}[0m
+[0;32mI (153292) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (153772) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (153772) FIREBASE: Payload: {"pH":4.80,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:54:54"}[0m
+[0;33mW (158882) LoRa_RX: RX Timeout[0m
+[0;32mI (163252) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (163252) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:2.00;K:1.20;RH_SW:54.9;Temp_SW:29.4;[0m
+[0;32mI (163262) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":2.00,"K":1.20,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:04"}[0m
+[0;32mI (163502) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (163972) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (163972) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":2.00,"K":1.20,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:04"}[0m
+[0;33mW (169092) LoRa_RX: RX Timeout[0m
+[0;32mI (173472) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (173472) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.60;K:0.80;RH_SW:54.9;Temp_SW:29.4;[0m
+[0;32mI (173482) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:14"}[0m
+[0;32mI (173702) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (174132) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (174132) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.60,"K":0.80,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:14"}[0m
+[0;33mW (179242) LoRa_RX: RX Timeout[0m
+[0;32mI (183692) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (183692) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.9;Temp_SW:29.5;[0m
+[0;32mI (183702) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:55:24"}[0m
+[0;32mI (183922) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (184342) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (184342) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.5,"timestamp":"2026-01-09 16:55:24"}[0m
+[0;33mW (189462) LoRa_RX: RX Timeout[0m
+[0;32mI (193912) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 10 dB[0m
+[0;32mI (193912) LORA: Received: pH:4.90;RH_THEC:27.50;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.9;Temp_SW:29.4;[0m
+[0;32mI (193922) LORA: JSON: {"pH":4.90,"RH_THEC":27.50,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:35"}[0m
+[0;32mI (194172) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (194642) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (194642) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.50,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.9,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:35"}[0m
+[0;33mW (199762) LoRa_RX: RX Timeout[0m
+[0;32mI (204132) LoRa_RX: Packet received: 96 bytes, RSSI: -84 dBm, SNR: 9 dB[0m
+[0;32mI (204132) LORA: Received: pH:4.90;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.70;K:0.90;RH_SW:54.8;Temp_SW:29.4;[0m
+[0;32mI (204142) LORA: JSON: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:45"}[0m
+[0;32mI (204362) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (204792) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (204792) FIREBASE: Payload: {"pH":4.90,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.70,"K":0.90,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:45"}[0m
+[0;33mW (209902) LoRa_RX: RX Timeout[0m
+[0;32mI (214352) LoRa_RX: Packet received: 96 bytes, RSSI: -86 dBm, SNR: 10 dB[0m
+[0;32mI (214352) LORA: Received: pH:5.00;RH_THEC:27.70;Temp_THEC:27.00;EC_THEC:0.00;N:0.00;P:1.50;K:0.70;RH_SW:54.8;Temp_SW:29.4;[0m
+[0;32mI (214362) LORA: JSON: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:55"}[0m
+[0;32mI (214602) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (215072) FIREBASE: SUCCESS: Data sent to Firebase (Status: 200)[0m
+[0;32mI (215072) FIREBASE: Payload: {"pH":5.00,"RH_THEC":27.70,"Temp_THEC":27.00,"EC_THEC":0.00,"N":0.00,"P":1.50,"K":0.70,"RH_SW":54.8,"Temp_SW":29.4,"timestamp":"2026-01-09 16:55:55"}[0m
