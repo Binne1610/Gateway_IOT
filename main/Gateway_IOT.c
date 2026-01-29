@@ -505,8 +505,10 @@ static void start_apsta(void)
 
 /* ------------------ Convert sensor data to JSON ------------------ */
 static void convert_to_json(const char *raw_data, char *json_out, size_t json_size) {
-    // Input: "pH:4.90;RH_THEC:27.90;Temp_THEC:26.90;EC_THEC:0.00;N:0.00;P:1.80;K:1.00;RH_SW:54.8;Temp_SW:29.4;"
-    // Output: {"pH":4.90,"RH_THEC":27.90,"Temp_THEC":26.90,...,"timestamp":"2026-01-09 14:30:25"}
+    // Multi-Stage Sensor Reading support:
+    // Input type:P - Partial (pH only): "type:P;pH:7.2;time:2026-01-16T14:30:25;boot:12;cycle:3"
+    // Input type:F - Full: "type:F;pH:7.2;T:25.3;RH:65.0;EC:1.2;N:50;P:30;K:40;SW_T:28.5;SW_RH:70.2;time:2026-01-16T14:30:25;boot:12;cycle:6"
+    // Output: {"type":"P","pH":7.2,"timestamp":"2026-01-16 14:30:25","boot":12,"cycle":3,"gateway_time":"2026-01-16 14:35:00"}
     
     char *out = json_out;
     out += snprintf(out, json_size - (out - json_out), "{");
@@ -530,13 +532,24 @@ static void convert_to_json(const char *raw_data, char *json_out, size_t json_si
             if (!first) {
                 out += snprintf(out, json_size - (out - json_out), ",");
             }
-            out += snprintf(out, json_size - (out - json_out), "\"%s\":%s", key, value);
+            
+            // Xử lý các trường đặc biệt
+            if (strcmp(key, "type") == 0) {
+                // type là string "P" hoặc "F"
+                out += snprintf(out, json_size - (out - json_out), "\"type\":\"%s\"", value);
+            } else if (strcmp(key, "time") == 0) {
+                // time từ Node (ISO 8601) -> chuyển key thành "node_timestamp"
+                out += snprintf(out, json_size - (out - json_out), "\"node_timestamp\":\"%s\"", value);
+            } else {
+                // Số (pH, T, RH, EC, N, P, K, SW_T, SW_RH, boot, cycle)
+                out += snprintf(out, json_size - (out - json_out), "\"%s\":%s", key, value);
+            }
             first = false;
         }
         token = strtok(NULL, ";");
     }
     
-    // Thêm timestamp
+    // Thêm gateway timestamp (thời điểm Gateway nhận được)
     time_t now;
     struct tm timeinfo;
     time(&now);
@@ -548,7 +561,7 @@ static void convert_to_json(const char *raw_data, char *json_out, size_t json_si
     if (!first) {
         out += snprintf(out, json_size - (out - json_out), ",");
     }
-    out += snprintf(out, json_size - (out - json_out), "\"timestamp\":\"%s\"", timestamp);
+    out += snprintf(out, json_size - (out - json_out), "\"gateway_timestamp\":\"%s\"", timestamp);
     
     snprintf(out, json_size - (out - json_out), "}");
     free(data_copy);
